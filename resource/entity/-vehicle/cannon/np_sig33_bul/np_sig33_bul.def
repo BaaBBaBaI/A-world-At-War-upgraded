@@ -1,0 +1,81 @@
+{game_entity
+	(include "/properties/cannon.ext")
+	{props "vehicle" "cannon" "wheeled" "round_sandbag2" "vision_cannon_low" "muzzle_large"}
+	{PatherID "cannon.large"}
+
+	("armor_medium" args 1.1)
+
+	("wheel" args "wheelright")
+	("wheel" args "wheelleft")
+
+	; 恢复为标准 2 人组乘员（炮手 + 指挥官/装填手）
+	("crew_wheeled_gun")
+
+	{boarder
+		{anm "gunner"
+			{forward	{end "pose_pak40_gunlayer" 10}}
+		}
+		{anm "commander"
+			{forward	{end "pose_pak40_charger" 10}}
+		}
+		{anm "driver1"
+			{forward {end "cannon_pak40_pusher_left" 10}}
+		}
+		{anm "driver2"
+			{forward {end "cannon_pak40_pusher_right" 10}}
+		}
+		{anm "seat1"
+			{forward {end "pose_seat_cannon1_left" 10}}
+		}
+		{anm "seat2"
+			{forward {end "pose_seat_cannon1_right" 10}}
+		}
+	}
+
+	{extender "inventory"
+		{box
+			{item "ammo bullet150 fg" 48}
+			{item "sandbag_kit2"}
+		}
+	}
+	{Weaponry
+		{place "gun"
+			{weapon "150mm_sig33_bul" filling "ammo bullet150 fg" 4}
+			{Rotate}
+			{StationaryFiring}
+			("abm_howitzer")
+		}
+	}
+
+	{mass 1750}
+	{Extension "sig33.mdl"}
+	(include "/properties/selection/cannon.inc" scale(0.7))
+
+	{bone "turret"
+		{limits -6 6}
+		{speed 0.001}
+	}
+	{bone "gun_rot"
+		{limits -4 73}
+		{speed 0.008}
+	}
+
+	; 彻底回归干净的 2 人操炮/推炮逻辑
+	{extender "cannon"
+		{animation
+			{switch "close"}
+			{move "cannon_pak40_pusher_left" "cannon_pak40_pusher_right"}
+			{aim "cannon_pak40_gunlayer" ""}
+			{fire "Cannon_gunlayer_fire-alert" "cannon_zis3_charger_fire 0.13"}
+			{reload "" "cannon_pak40_charger"}
+		}
+		{move {workers "driver1" "driver2"} {obstacle "close"}}
+		{attack {workers "gunner" "commander"} {obstacle "open"}}
+		{rotate_ik_Limit 0}
+	}
+
+	{Chassis "track"
+		("car_trace" fx("tracewheel05") step(0.07) wheell("wlf") wheelr("wrf") bonel("FXtraceL1") boner("FXtraceR1"))
+		("loco_medium") ; 保持适中的物理推力，确保2个人也能正常推动1750kg的炮
+	}
+}

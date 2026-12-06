@@ -1,0 +1,7 @@
+{material bump
+	{diffuse "b1_turret_01_AM"}
+	{bump "b1_turret_01_ANM"}
+	{specular "b1_turret_01_AO"}
+	{color "229 229 229 25"}
+	{blend none}
+}

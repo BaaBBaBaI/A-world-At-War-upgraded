@@ -836,6 +836,63 @@
 				{"elite_at_rifle_2" "<c(c3baae)>Elite AT-rifle support"}
 				{"stormtroopermg" "<c(c3baae)>Elite machine gunner"}
 			}
+			{"bul"
+				{"ap_miner" "<c(c3baae)>combat engineer (AP mines)"}
+				{"at_miner" "<c(c3baae)>combat engineer (AT mines)"}
+				{"at_rifle" "<c(c3baae)>AT-Rifle infantry"}
+				{"at_rifle2" "<c(c3baae)>AT-Rifle support infantry"}
+				{"bazooker" "<c(c3baae)>AT infantry"}
+				{"bazooker2" "<c(c3baae)>AT support infantry"}
+				{"bearer_ammo" "<c(c3baae)>Ammo cache infantry"}
+				{"elite" "<c(c3baae)>Planina okhrana"}
+				{"elite2" "<c(c3baae)>Planina okhrana"}
+				{"elite3" "<c(c3baae)>Planina okhrana"}
+				{"elite4" "<c(c3baae)>Bulgarian SS Grenadier"}
+				{"elite5" "<c(c3baae)>Bulgarian SS Grenadier"}
+				{"elite6" "<c(c3baae)>Bulgarian SS Grenadier"}
+				{"elite_at" "<c(c3baae)>Planina okhrana"}
+				{"flamer" "<c(c3baae)>flamethrower infantry"}
+				{"flamer2" "<c(c3baae)>flamethrower support infantry"}
+				{"flamer3" "<c(c3baae)>shock infantry"}
+				{"home_guard" "<c(c3baae)>partisan"}
+				{"home_guard2" "<c(c3baae)>partisan"}
+				{"home_guard3" "<c(c3baae)>partisan tank hunter"}
+				{"home_guard4" "<c(c3baae)>partisan hunter"}
+				{"flagbearer" "<c(c3baae)>flagbearer"}
+				{"medic" "<c(c3baae)>medic"}
+				{"mgun" "<c(c3baae)>machine gunner"}
+				{"oficer" "<c(c3baae)>officer"}
+				{"radioman" "<c(c3baae)>radio operator"}
+				{"rifle" "<c(c3baae)>rifleman"}
+				{"rifle2" "<c(c3baae)>assault rifleman"}
+				{"rifle3" "<c(c3baae)>rifleman"}
+				{"saper" "<c(c3baae)>mine disposal expert"}
+				{"scout" "<c(c3baae)>observer infantry"}
+				{"scout2" "<c(c3baae)>observer infantry"}
+				{"smg" "<c(c3baae)>SMG infantry"}
+				{"smg2" "<c(c3baae)>assault SMG infantry"}
+				{"smg3" "<c(c3baae)>shock infantry"}
+				{"smg4" "<c(c3baae)>shock infantry"}
+				{"sniper" "<c(c3baae)>sniper"}
+				{"sturmovik" "<c(c3baae)>Baykaltsi parashutist"}
+				{"sturmovik2" "<c(c3baae)>Baykaltsi parashutist"}
+				{"sturmovik3" "<c(c3baae)>Baykaltsi parashutist"}
+				{"sturmovik4" "<c(c3baae)>Baykaltsi parashutist"}
+				{"sturmovik4b" "<c(c3baae)>Baykaltsi parashutist"}
+				{"sturmovik5" "<c(c3baae)>Baykaltsi parashutist"}
+				{"sturmovik5b" "<c(c3baae)>Baykaltsi parashutist"}
+				{"sturmovik6" "<c(c3baae)>Baykaltsi parashutist"}
+				{"sturmovik6b" "<c(c3baae)>Baykaltsi parashutist"}
+				{"squadleader" "<c(c3baae)>squad leader"}
+				{"squadleader2" "<c(c3baae)>assault squad leader"}
+				{"tankman" "<c(c3baae)>tank crew"}
+				{"tankman2" "<c(c3baae)>tank commander"}
+				{"vehicle_supporter" "<c(c3baae)>soldier"}
+				{"reco" "<c(c3baae)>Reconnaissance Leader"}
+				{"reco2" "<c(c3baae)>Reconnaissance infantry"}
+				{"reco3" "<c(c3baae)>Reconnaissance sniper"}
+				
+			}
 		}
 		{"civilian"
 			{"civilian1" "Civilian"}
@@ -1426,6 +1483,42 @@
  		{"hero10_chn" "German Arty Support"}  
 		{"hero12_chn" "Soviet Aid IS 2"} 
    
+		; --- Bulgaria ---
+		{"home_guards(bul)" "Irregular Partisans"}
+		{"smgs(bul)" "Assault Infantry"}
+		{"riflemans(bul)" "Regular Infantry"}
+		{"elites(bul)" "Mountain Guard"}
+		{"stormtroopers(bul)" "Baykaltsi Paratroopers"}
+		{"storm_mech_bul" "Mech. Baykaltsi"}
+		{"ap_miners(bul)" "Combat Engineers"}
+		{"sappers(bul)" "Sappers"}
+		{"recon(bul)" "Recon Squad"}
+		{"riflemans2(bul)" "Riflemen"}
+		{"smgs2(bul)" "SMG Gunners"}
+		{"tankmans(bul)" "Tank Crew"}
+		{"at_rifles(bul)" "AT Rifle Team"}
+		{"bazookers(bul)" "AT Infantry"}
+		{"mgs2(bul)" "Machine Gunners"}
+		{"stormtroopers1(bul)" "Elite Marksmen"}
+		{"stormtroopers2(bul)" "Elite AT Infantry"}
+		{"stormtroopers3(bul)" "Elite Support Infantry"}
+		{"flamers(bul)" "Flamethrowers"}
+		{"snipers(bul)" "Sniper"}
+		{"officers(bul)" "Officer"}
+		{"hero1_bul" "Partisans"}
+		{"hero2_bul" "Observer Team (S)"}
+		{"hero3_bul" "Ostfront Grenadiers (S)"}
+		{"hero4_bul" "YaG-10 (29-K)"}
+		{"hero5_bul" "Elite Infantry Support"}
+		{"hero6_bul" "Maresal"}
+		{"hero7_bul" "Partisan Tank Hunters"}
+		{"hero8_bul" "PaK40 x2 (German Aid)"}
+		{"hero9_bul" "Semovente 90/53 (Aid)"}
+		{"hero10_bul" "Wespe (German Aid)"}
+		{"hero11_bul" "Radio Operator"}
+		{"hero12_bul" "KV-2 (Captured)"}
+		{"hero13_bul" "sIG33 150mm"}
+		{"hero14_bul" "Bulgarian Cavalry"}
 	}
 	
 	{"entity"
@@ -2204,6 +2297,43 @@
 		{"m5a1_chn" "M5A1 Stuart"}
 		{"amr35-13mm_chn" "Amr35 13mm"}
 		{"epuc-26_chn_1931" "T-26 1931"}
+		; --- Bulgaria ---
+		{"r12_bul" "BMW R12"}
+		{"np_sdkfz251_bul" "Sd.Kfz.251"}
+		{"mercedes_bul" "Mercedes L3000"}
+		{"mercedes_bul_art" "Mercedes L3000 (Ammo)"}
+		{"mercedes_bul_eng" "L3000 (Engineer)"}
+		{"mg08_stan" "MG08 HMG"}
+		{"flak38_wheeled_bul" "FlaK38 20mm AA Gun"}
+		{"sgrw34_bul" "sGrW34 81mm Mortar"}
+		{"pak36_bul" "PaK36 37mm AT Gun"}
+		{"pak38_bul" "PaK38 50mm AT Gun"}
+		{"77mm_fk_96" "FK96 77mm Field Gun"}
+		{"75mm_shneider_bul" "Schneider 75mm Field Gun"}
+		{"76mm_obr1927" "M1927 76mm Infantry Gun"}
+		{"np_sig33_bul" "sIG33 150mm"}
+		{"sturmpz1" "Bison"}
+		{"l335_bul" "L3/35"}
+		{"sdkfz223_bul" "Sd.Kfz.223 (Radio)"}
+		{"pzkpfw35t_bul" "Panzer 35(t)"}
+		{"t11_bul" "Skoda T-11"}
+		{"sdkfz232_bul" "Sd.Kfz.232"}
+		{"r35_bul" "Renault R35"}
+		{"h39_bul" "Hotchkiss H39"}
+		{"s35_bul" "Skoda S35"}
+		{"pzb2" "Char B1 bis (Captured)"}
+		{"pz4g_bul" "Panzer IV Ausf.G"}
+		{"pzkpfw756" "KV-1 (Captured 75mm)"}
+		{"m4732_bul" "Semovente L40 47/32"}
+		{"tacam_r2" "TACAM R-2"}
+		{"stug3g_bul" "StuG III Ausf.G"}
+		{"jagdpanzer_iv_bul" "Jagdpanzer IV/70"}
+		{"maresal" "Maresal"}
+		{"yag10_29k" "YaG-10 (29-K)"}
+		{"kv-2_ger" "KV-2 (Captured)"}
+		{"m9053_bul" "Semovente M41 90/53"}
+		{"ketten" "Kettenkrad"}
+		{"76mm_obr1927_bul" "M1927 76mm Howitzer"}
 	}
 	{"ammo"
 		{"arl" "Air rocket"}
@@ -2332,6 +2462,9 @@
 		{"ckm_wz30_mgun" "Ciezki Karabin Maszynowy WZ30"}
 		
 
+		; --- Bulgaria ---
+		{"bullet77_eng ap" "AP 77mm"}
+		{"bullet77_eng fg" "HE 77mm"}
 	}
 	{"weapon"
 		{"type"
@@ -2804,6 +2937,20 @@
 		{"kgm40" "KGM-40"}
 		{"suomi_m31" "Suomi KP"}
 		{"fin_noscope" "Sniper Pystykorva"}
+		; --- Bulgaria ---
+		{"150mm_sig33_how2" "15 cm sIG 33"}
+		{"47mm_skoda_pak" "47mm Skoda"}
+		{"75mm_dt" "75mm DT"}
+		{"76mm_obr1927" "76mm OBR1927"}
+		{"77mm" "77mm FK 96"}
+		{"madsen" "Madsen MG"}
+		{"manliher_m95_sniper" "Manliher m95 sniper"}
+		{"mg08" "MG08 MG"}
+		{"solothurn" "Solothurn"}
+		{"zb53_mg" "ZB-53"}
+		{"zk-383" "ZK-383"}
+		{"77mm_fk96" "77mm FK 96"}
+		{"150mm_sig33_bul" "15 cm sIG 33"}
 	}
 	{"container"
 		{"box" "Box"}
@@ -2991,5 +3138,13 @@
 		{"hun_paradropammo" "Signal - ammo paradrop"}
 		{"brxisa45 fg" "45 Mortar Round"}
 		
+		; --- Bulgaria ---
+		{"brandflasche" "AT grenade Brandflasche"}
+		{"helmet3_ger2" "Helmet"}
+		{"mannlicher_m1895_aiminerAP" "Steyr-Mannlicher M1895"}
+		{"mannlicher_m1895_aiminerAT" "Steyr-Mannlicher M1895"}
+		{"radioman_hat1" "Radio operator Cap"}
+		{"winterhat_pla" "Winterhat"}
+		{"cap_bul" "Officer Cap"}
 	}
 }

@@ -1,0 +1,61 @@
+{breed
+	{skin "bulgarian_police"}
+	{portrait "bul_elite3"}
+	{icon officer}
+	{icon_priority 1}
+	{nationality bul}
+	{tags "officer"}
+	{armors
+		{head "radioman_hat1"}
+	}
+	{perks
+		{"health" "300%"
+		}
+		{"health_regeneration" "100%"
+		}
+		{"stamina" "200%"
+		}
+		{"stamina_regeneration" "300%"
+		}
+		{"vision" "mp_soldier"
+		}
+		{"speed" 0.9
+		}
+		{"stealth"
+		}
+		{"tank"	1.0
+		}
+		{"vehicle" 1.0
+		}
+		{"cannon" 1.0
+		}
+		
+		{"pistol" lvl_3
+		}
+		{"smg" lvl_3
+		}
+		{"mgun" lvl_3
+		}
+		{"rifle" lvl_3
+		}
+		{"rocketlauncher" lvl_3
+		}
+		{"melee" lvl_3
+		}
+		{"field_glass2"} 
+	}
+	{veterancy
+		(include "veterancy_generic.inc")
+		("veterancy_1")
+	}
+	{inventory
+		{item "ammo rifle" 100}
+		{item "bandage" 3}
+		{item "grenade m24" 2}
+		{item "binocular"}
+		{item "manliher_m95_sniper" filled}
+		{item "smoke grenade" 2}
+		{item "knife_rus"}
+		{in_hands 3}
+	}
+}

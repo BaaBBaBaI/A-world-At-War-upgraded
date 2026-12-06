@@ -1,0 +1,7 @@
+{actor
+	(include "/properties/stuff_small.ext")
+	{extender "stuff"
+		{item "helmet2_ger2"}
+	}
+	{Extension "helmet2_ger2.mdl"}
+}

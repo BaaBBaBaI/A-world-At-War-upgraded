@@ -1,0 +1,245 @@
+;Exported by: Jakob
+;Date:        Tue Nov 18 20:29:02 2014
+;File:        C:\Users\Jakob\Desktop\Files\Tanks\mow tanks\Maresal\xx\maresal_xx.max
+{Skeleton
+	{bone "basis"
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{bone "body"
+			{parameters "id=body;"}
+			{Position -1.86423	0.0253	18.2614}
+			{VolumeView "body.ply"}
+			{bone "gun_rot"
+				{parameters "id=spa;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					31.0378	0	1.7584
+				}
+				{VolumeView "gun_rot.ply"}
+				{bone "gun"
+					{parameters "id=gun;"}
+					{Matrix34
+						1	0	0
+						0	0	1
+						0	-1	0
+						5.68512	-0.00506973	-0.0167244
+					}
+					{VolumeView "gun.ply"}
+				}
+			}
+			{bone "wheell0"
+				{parameters "id=body;"}
+				{Matrix34
+					0.9	0	0
+					0	0	-0.9
+					0	1	0
+					34.7335	20.3517	-7.54963
+				}
+				{VolumeView "wheell0.ply"}
+			}
+			{bone "wheell1"
+				{parameters "id=body;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					-30.4848	20.1078	-8.8283
+				}
+				{VolumeView "wheell1.ply"}
+			}
+			{bone "wheelr0"
+				{parameters "id=body;"}
+				{Matrix34
+					0.9	0	0
+					0	0	-0.9
+					0	1	0
+					34.7335	-20.4022	-7.54963
+				}
+				{VolumeView "wheelr0.ply"}
+			}
+			{bone "wheelr1"
+				{parameters "id=body;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					-30.4848	-20.1584	-8.8283
+				}
+				{VolumeView "wheelr1.ply"}
+			}
+			{bone "wheell2"
+				{parameters "id=body;"}
+				{Matrix34
+					0.85	0	0
+					0	0	-0.85
+					0	1	0
+					22.4536	21.3438	-11.4784
+				}
+				{VolumeView "wheell2.ply"}
+			}
+			{bone "wheell3"
+				{parameters "id=body;"}
+				{Matrix34
+					0.85	0	0
+					0	0	-0.85
+					0	1	0
+					8.64695	21.3438	-11.4784
+				}
+				{VolumeView "wheell3.ply"}
+			}
+			{bone "wheell4"
+				{parameters "id=body;"}
+				{Matrix34
+					0.85	0	0
+					0	0	-0.85
+					0	1	0
+					-5.38645	21.3437	-11.4784
+				}
+				{VolumeView "wheell4.ply"}
+			}
+			{bone "wheell5"
+				{parameters "id=body;"}
+				{Matrix34
+					0.85	0	0
+					0	0	-0.85
+					0	1	0
+					-19.193	21.3438	-11.4784
+				}
+				{VolumeView "wheell5.ply"}
+			}
+			{bone "wheell6"
+				{parameters "id=body;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					1.94668	18.0338	-4.1094
+				}
+				{VolumeView "wheell6.ply"}
+			}
+			{bone "wheelr2"
+				{parameters "id=body;"}
+				{Matrix34
+					0.85	0	0
+					0	0	-0.85
+					0	1	0
+					22.4536	-21.3944	-11.4784
+				}
+				{VolumeView "wheelr2.ply"}
+			}
+			{bone "wheelr3"
+				{parameters "id=body;"}
+				{Matrix34
+					0.85	0	0
+					0	0	-0.85
+					0	1	0
+					8.64695	-21.3944	-11.4784
+				}
+				{VolumeView "wheelr3.ply"}
+			}
+			{bone "wheelr4"
+				{parameters "id=body;"}
+				{Matrix34
+					0.85	0	0
+					0	0	-0.85
+					0	1	0
+					-5.38645	-21.3944	-11.4784
+				}
+				{VolumeView "wheelr4.ply"}
+			}
+			{bone "wheelr5"
+				{parameters "id=body;"}
+				{Matrix34
+					0.85	0	0
+					0	0	-0.85
+					0	1	0
+					-19.193	-21.3944	-11.4784
+				}
+				{VolumeView "wheelr5.ply"}
+			}
+			{bone "wheelr6"
+				{parameters "id=body;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					1.94668	-18.0844	-4.1094
+				}
+				{VolumeView "wheelr6.ply"}
+			}
+			{bone "symbol"
+				{Matrix34
+					-1	0	0
+					0	-0.838671	0.544639
+					0	0.544639	0.838671
+					10.6187	18.156	3.81255
+				}
+				{VolumeView "symbol.ply"}
+			}
+			{bone "symbol2"
+				{Matrix34
+					-1	0	0
+					0	-0.843391	0.5373
+					0	0.5373	0.843391
+					10.6187	-18.0911	3.81255
+				}
+				{VolumeView "symbol2.ply"}
+			}
+		}
+		{bone "trackl"
+			{parameters "id=trackleft;"}
+			{Position 0.282816	20.5337	8.43893}
+			{VolumeView "trackl.ply"}
+		}
+		{bone "trackr"
+			{parameters "id=trackright;"}
+			{Position 0.226896	-20.5337	8.4409}
+			{VolumeView "trackr.ply"}
+		}
+		{bone "boogier1"
+			{parameters "id=body;"}
+			{Matrix34
+				0	1	0
+				-1	0	0
+				0	0	1
+				-14.1505	-16.9748	9.0636
+			}
+			{VolumeView "boogier1.ply"}
+		}
+		{bone "boogier0"
+			{parameters "id=body;"}
+			{Matrix34
+				0	1	0
+				-1	0	0
+				0	0	1
+				13.6895	-16.9748	9.0636
+			}
+			{VolumeView "boogier0.ply"}
+		}
+		{bone "boogiel0"
+			{parameters "id=body;"}
+			{Matrix34
+				0	1	0
+				-1	0	0
+				0	0	1
+				13.6895	16.9748	9.0636
+			}
+			{VolumeView "boogiel0.ply"}
+		}
+		{bone "boogiel1"
+			{parameters "id=body;"}
+			{Matrix34
+				0	1	0
+				-1	0	0
+				0	0	1
+				-14.1505	16.9748	9.0636
+			}
+			{VolumeView "boogiel1.ply"}
+		}
+	}
+}

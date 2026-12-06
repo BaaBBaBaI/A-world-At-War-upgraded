@@ -1,0 +1,13 @@
+{from "pattern rifle"
+	{entity "feg_35_m"}
+	{fireSound "rifle/mauser98k"}
+	{reloadSound "kar98k_reload"}
+	{recoveryTime 1.35}
+	("accuracy_carabine")
+	{desc "Repeating Rifle Mannlicher M1888"}
+	{tag "bolt"}
+
+	{aimRange 70}	; == maxRange
+	{maxRange 75}
+}
+

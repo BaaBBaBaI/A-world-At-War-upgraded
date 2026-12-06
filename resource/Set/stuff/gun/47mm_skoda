@@ -1,0 +1,17 @@
+{from "pattern gun"		
+	{filling "bullet47"}
+	{fireSound "gun/45mm_20k"}
+	{reloadSound "gun_r02"}
+	{rechargeTime 4}
+	("range_minimum")
+	("speed" s(775))
+	("caliber_minimum")
+	{projectileDamage 73}
+
+	("damage" a(73) b(66) c(57) d(48) e(42))
+	{parameters "apcr" 
+	("damage" a(120) b(70) c(45) d(35) e(22)) 
+	}
+	("accuracy_medium")
+}
+

@@ -1,0 +1,8 @@
+{game_entity
+	(include "/properties/stuff_small.ext")
+	{Extension "madsen_m1902.mdl"}
+	{extender "stuff"
+		{item "madsen"}
+	}
+	{nogroupmesh 1}
+}

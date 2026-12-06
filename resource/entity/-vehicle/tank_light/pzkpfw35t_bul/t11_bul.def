@@ -1,0 +1,110 @@
+{game_entity
+	(include "/properties/tank.ext")
+	(include "/properties/selection/vehicle.inc" scale(1.2))
+	{collider "tank.light"}
+	{props "light" "turret_rotator" "vision_vehicle_low" "muzzle_small"}
+	{targetClass "light_tank"}
+	{patherId "tank.light"}
+	{extender "enumerator"}
+	{volume "body1"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "body2"
+		{tags "body"}
+		{component "body"}
+	}
+	("armor_medium" turret(25 15 15 8) body(25 16 15 8))
+	("armor_engine"  t(10 16 15 8))
+	("crew_4_human")
+	("crew_human" place(charger)	door1(emit1) door2(emit2) visor(driver))
+	{boarder
+		{anm "left"
+			{forward	{begin	"board_tank_left"}}
+			{reverse 	{end	"emit_tank_1_hold"}}
+		}
+		{anm "right"
+			{forward	{begin	"board_tank_right"}}
+			{reverse 	{end	"emit_tank_1_hold"}}
+		}
+		{anm "armor"
+			{forward	{begin	"board_lowArmor"} {end "pose_seat_armor_2"}}
+			{reverse 	{end	"emit_tank_2"}}
+		}
+		{anm "armor1"
+			{forward	{begin	"board_lowArmor"} {end "pose_seat_armor_2"}}
+			{reverse 	{end	"emit_body"}}
+		}
+		{anm "armor2"
+			{forward	{begin	"board_lowArmor"} {end "pose_seat_armor_1"}}
+			{reverse 	{end	"emit_body"}}
+		}
+	}
+	("seat_human" place(seat1) bone(seat01) door(emit3)  animation(armor1))
+	("seat_human" place(seat2) bone(seat02) door(emit4)  animation(armor2))
+	("seat_human" place(seat3) bone(seat03) door(emit5)  animation(armor2))
+	
+	{extender "inventory"
+		{box
+			{Size 6 7}
+			{item "bullet47 ap" 22}
+			{item "bullet47 apcr" 4}
+			{item "bullet47 fg" 46}
+			{item "ammo mgun" 1700}
+			{item "m24" "grenade" 5}
+			{item "mp28" filled}
+			{item "ammo pistol" 200}
+		}
+	}
+	{Weaponry
+		("restore_ik_time")
+		{place "gun"
+			{RestoreIKAfterAim}
+			{weapon "47mm_skoda_pak" filling "ammo bullet47 ap" 1}
+			{gunner "gunner"}
+			{charger "gunner"}
+			("abm_low")		
+		}
+		{place "mgun"
+			{type "mgun_coaxial"}
+			{weapon "zb53_mg" filled}
+			{foresight "Foresight3"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{basic}
+			("abm_mgun")
+		}
+		{ place "mgun1"
+			{type "mgun_hull"}
+			{weapon "zb53_mg" filled}
+			{foresight "Foresight4"}
+			{gunner "charger"}
+			{charger "charger"}
+			("abm_mgun")
+		}
+		
+	}
+	{mass 10500}
+	{Chassis
+		("tank_trace" fx("tracks_sm") step(0.32) len(0.4))
+		{Locomotion ("locomotion")
+				{maxspeed   35}
+				{maxSpeedAtMaxTurn 15}
+			{StartTime 30}
+			{TurnTime 18}
+				{TurnRadius 7} 
+				{BrakeTime  2}
+				{StopTime   3}	
+			}
+			{FuelBag
+				{volume 153 }	
+				{rate	13.3 }   
+				{remain 153 }
+				{fuel "fuel"}
+			}
+		}
+	{Extension "t11.mdl"}
+	{bone "turret"
+		{speed 0.0065}
+	}
+}

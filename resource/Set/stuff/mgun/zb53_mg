@@ -1,0 +1,6 @@
+{from "pattern mgun"
+	{filling "ammo mgun" 100}
+	{entity "ZB53_mg"}
+	{fireSound	"mgun/besa_burst/"}
+	{recoveryTime 0.1}
+}

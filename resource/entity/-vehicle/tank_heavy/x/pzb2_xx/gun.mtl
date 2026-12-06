@@ -1,0 +1,7 @@
+{material bump
+	{diffuse "b1_guns_AM"}
+	{bump "b1_guns_ANM"}
+	{specular "b1_guns_AO"}
+	{color "229 229 229 25"}
+	{blend none}
+}

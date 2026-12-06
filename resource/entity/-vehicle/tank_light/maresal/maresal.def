@@ -1,0 +1,90 @@
+{Entity
+	(include "/properties/tank.ext")
+	(include "/properties/selection/vehicle.inc" scale(1.2))
+	{props "light" "-turret" "vision_vehicle_medium" "muzzle_medium_sides"}
+
+
+		
+	("armor_spa_light" armor(60 45 30 30))
+	("armor_engine" t(30 45 30 30))
+	("armor_mantlet" t(60))
+	("shield" args 30)
+	{extender "shield"
+				{on}
+		}
+		{component "shieldl1" {tags "shield"}}
+		{component "shieldl2" {tags "shield"}}
+		{component "shieldl3" {tags "shield"}}
+		{component "shieldr1" {tags "shield"}}
+		{component "shieldr2" {tags "shield"}}
+		{component "shieldr3" {tags "shield"}}
+	
+	("crew_2_human")
+	
+	{boarder
+			{anm "left"
+				{forward	{begin	"board_tank_left"}}
+				{reverse 	{end	"emit_tank_1_hold"}}
+			}
+			{anm "right"
+				{forward	{begin	"board_tank_right"}}
+				{reverse 	{end	"emit_tank_1_hold"}}
+			}
+	}
+	{sensor
+			{visor "top"
+				{vision "vehicle_top_turret"}
+				{bone "visor1"}
+			}
+	}
+	{extender "inventory"
+		{box
+			{item "bullet75 ap" 45}
+			{item "bullet75 fg" 10}
+			{item "bullet75 apcr" 5}
+			{item "sandbag_kit2"}
+		}
+	}
+	{Weaponry
+		{place "gun"
+			{weapon "75mm_dt" filled}
+			{charger "gunner"}
+			("abm_medium")
+	        }
+	}
+
+	{Extension "maresal.mdl"}
+	
+	{mass 10000}
+	{Chassis
+		("tank_trace" fx("tracks_sm") step(0.4) len(0.6))
+		{Locomotion ("locomotion")
+			{maxspeed          28}
+			{maxSpeedAtMaxTurn 12}
+			{StartTime 36}
+			{TurnTime 14}
+			{TurnStart  1.2}			
+			{TurnRadius 10} 
+    			{TurnStop   0.6}
+			{BrakeTime  1.5}
+			{StopTime   2}
+     			{Gears  0.1 0.25 0.7}
+			{RearGears  0.27}
+		}
+		{FuelBag
+			{volume 165 }	
+			{rate	    8 }   
+			{remain 165 }
+			{fuel "fuel"}
+			}
+		{speed
+        		{Normal  24}
+    		}
+	}
+	{bone "turret"
+		{speed 0.003}
+	}
+	{bone "gun_rot"
+		{speed 0.002}
+	}
+}

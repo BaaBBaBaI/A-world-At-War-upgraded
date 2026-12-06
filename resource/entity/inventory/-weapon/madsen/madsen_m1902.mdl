@@ -1,0 +1,100 @@
+;Exported by: Filippo
+;Date:        Sat Aug 30 21:05:47 2014
+;File:        C:\3dsmax7\scenes\madsen.max
+{Skeleton
+	{bone "madsen_m1902"
+		{parameters "CommonMesh ;Type = actor ;Model = entity/invetory/weapon/madsen_m1902;ID=rifle;"}
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{VolumeView "madsen_m1902.ply"}
+		{bone "handle"
+			{Matrix34
+				1	0	0
+				0	0.999983	-0.00579479
+				0	0.00579479	0.999983
+				-6.57618	-2.21616	0.497856
+			}
+		}
+		{bone "foresight3"
+			{Position 17.4969	1.50588	0.0542763}
+		}
+		{bone "body"
+			{Matrix34
+				0	0	1
+				1	0	0
+				0	1	0
+				6.36075	1.733076	0.249367
+			}
+			{VolumeView "body.ply"}
+		}
+	}
+}
+{Volume "body"
+	{Box 1.31458 4.65867 1.49908}
+	{Bone "madsen_m1902"}
+	{Matrix34
+		0	0.0336023	5.79524
+		5.96973	0.000338816	0
+		-0.000300449	5.29374	-0.0306945
+		-2.47424	-0.10258	0.202249
+	}
+}
+{Volume "select"
+	{Box 1.31458 4.65867 1.49908}
+	{Bone "madsen_m1902"}
+	{Matrix34
+		0	0.031471	5.42765
+		5.59108	0.000317325	0
+		-0.000281391	4.95796	-0.0287476
+		-2.47425	0.149098	0.200789
+	}
+}
+{Extender "preview"
+	{"Stuff"
+		{camera
+			{origin 7.45234	-14.6122	24.5692}
+			{lookat 4.99306	-0.351958	-0.151392}
+			{fov 45}
+			{horizon -172}
+		}
+		{lights
+			{"0"
+				{type point}
+				{position 4.96041	4.34481	25.9709}
+			}
+			{"1"
+				{type directional}
+				{direction -0.0101697	0.498574	-0.0363347}
+			}
+			{"2"
+				{type point}
+				{position 4.96041	29.9718	3.44789}
+			}
+		}
+	}
+	{"Stuff_primary"
+		{camera
+			{origin 6.24727	-5.73078	29.1439}
+			{lookat 5.61583	-3.15521	13.4485}
+			{fov 45}
+			{horizon 177.956}
+		}
+		{lights
+			{"0"
+				{type point}
+				{position 4.98441	28.816	7.59465}
+			}
+			{"1"
+				{type point}
+				{position 4.98441	2.06854	25.95}
+			}
+			{"2"
+				{type directional}
+				{direction -0.00503225	0.494215	-0.0756686}
+			}
+		}
+	}
+}

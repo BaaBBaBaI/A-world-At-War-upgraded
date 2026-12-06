@@ -1,0 +1,6 @@
+{from "maxim"
+	{filling "ammo mgun" 250}
+	{entity "mg_08"}
+	("recoveryTime" r(550))
+	("speed" s(785))
+}

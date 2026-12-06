@@ -1,0 +1,99 @@
+{game_entity
+	(include "/properties/tank.ext")
+	(include "/properties/selection/vehicle.inc" scale(1.2))
+	{collider "tank.light"}
+	{props "light" "turret_rotator" "vision_vehicle_minimum"}
+	{patherId "tank.light"}
+	{targetClass "light_tank" "bullet"}
+	{tag "l335"}
+
+	{volume "body1"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "body2"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "body3"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "mantlet"
+		{tags "mantlet"}
+		{component "mantlet"}
+	}
+	{volume "mantlet1"
+		{tags "mantlet"}
+		{component "mantlet"}
+	}
+	{volume "gun_rot1"
+		{tags "mantlet"}
+		{component "mantlet"}
+	}
+	("armor_spa_light" armor(14 8 8 7))
+	("armor_engine"  t(7))
+        ("armor_mantlet" t(14))
+
+	("crew_2_human")
+	{boarder
+		{anm "left"
+			{forward	{begin	"board_LowTank_left"}}
+			{reverse 	{end	"emit_tank_1_hold"}}
+		}
+		{anm "right"
+			{forward	{begin	"board_LowTank_left"}}
+			{reverse 	{end	"emit_tank_1"}}
+		}
+	}
+	{sensor
+		{visor "main"
+			{vision "tank_main-l"}
+			{bone "foresight3"}
+		}
+		{Visor "driver"
+			{vision "tank_driver"}
+			{bone "visor"}
+		}
+	}
+
+	{extender "inventory"
+		{box
+			{item "breda_38_x2" filled {user "mgun"}}
+			{item "ammo mgun" 1896}
+		}
+	}
+	{Weaponry
+		{place "mgun"
+			;{weapon "breda_38_x2" filled}
+			{Barrels 2}
+			{foresight "foresight3"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{Rotate}
+			("abm_mgun")
+		}
+	}
+;2000~2500 built.3.2t,43hp,42km/h,45L/125km.3.2t=3.072,43hp=10.75,mgun=30,total=43.822*0.9*0.9=35.49582	;END 20170916
+	{mass 3200}
+	{Chassis
+		("tank_trace" fx("tracks_sm2") step(0.15) len(0.6))
+		{Locomotion ("locomotion")
+			{maxspeed   32}
+			{maxSpeedAtMaxTurn 10}
+			{StartTime  22};3 new time
+			{TurnTime   15};2 new time;     ǿ      CV33  ת      
+		}
+		{FuelBag
+			{volume 45}
+			{rate	18};(45/125)*50
+			{remain 45}
+			{fuel "fuel"}
+		}
+		{speed
+			{Normal  12}
+			{Slow  21}
+		}
+	}
+	{Extension "l335.mdl"}
+}

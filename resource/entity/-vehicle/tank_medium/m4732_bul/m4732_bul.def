@@ -1,0 +1,134 @@
+{game_entity
+	(include "/properties/tank.ext")
+	(include "/properties/selection/vehicle.inc"  scale(1.2))
+	{collider "tank.light"}
+	{props "light" "-turret" "self_propelled" "vision_vehicle_low" "muzzle_small"}
+	{targetClass "tank" "bullet"}
+	{targetSelector "tank_bullet"}
+	{patherId "tank.light"}
+	
+	{volume "body1"
+		{component "body"}
+		{tags "body"}
+	}
+	{volume "body2"
+		{component "body"}
+		{tags "body"}
+	}
+	{volume "body3"
+		{component "body"}
+		{tags "body"}
+	}
+	{volume "body4"
+		{component "body"}
+		{tags "body"}
+	}
+	{volume "body5"
+		{component "body"}
+		{tags "body"}
+		{thickness 50}
+	}
+	{volume "body6"
+		{component "body"}
+		{tags "body"}
+	}
+	{volume "body7"
+		{component "body"}
+		{tags "body"}
+	}
+	{volume "body8"
+		{component "body"}
+		{tags "body"}
+	}
+	{volume "engine"
+		{thickness 15}
+	}
+	
+	("armor_spa_light" armor(30 15 15 5))
+
+	{boarder
+		{anm "driver"
+			;{forward	{begin	"board_tank_left"} {end "seat_gunner_moto"}}
+			{forward	{begin	"board_tank_left"} {end "seat_driver_car"}}
+			{reverse 	{end	"emit_tank_1_hold"}}
+		}
+		{anm "gunner"
+			{forward	{begin	"board_tank_right"} {end "pose_pak40_gunlayer"}}
+			{reverse 	{end	"emit_tank_2_hold"}}
+		}
+		{anm "charger"
+			{forward	{begin	"board_tank_left"} {end "seat_armor1"}}
+			{reverse 	{end	"emit_tank_2_hold"}}
+		}
+	}
+
+	(define "crew_human"
+		{placer
+			{place "%place" {group "crew"} {linkbone "%place"} {turnoff {sensor} {shadow}}}
+		}
+		{boarder
+			{door "%door1"}
+			{door "%door2"}
+			{link "%door1" "%place" {anm "%place"} {forward putoff} {reverse puton}}
+			{link "%door2" "%place" {anm "%place"} {forward putoff} {reverse puton}}
+		}
+	)
+
+	("crew_human" place(gunner)		door1(emit1) door2(emit2) visor(main))
+	("crew_human" place(driver)		door1(emit1) door2(emit2) visor(driver))
+	("crew_human" place(charger)	door1(emit1) door2(emit2) visor(human))
+	
+	{placer
+		{place "driver" {visor "driver"} {openForCrush}}
+		{place "gunner" {visor "main"} {openForCrush}}
+		{place "charger" {visor "human"} {openForCrush}}
+	}
+	
+	{sensor
+		{visor "main"
+			{vision "tank_main-l"}
+			{bone "foresight1"}
+		}
+		{Visor "driver"
+			{vision "tank_driver"}
+			{bone "visor2"}
+		}
+	}
+	
+	
+	{extender "inventory"
+		{box
+			{item "bullet47 ap" 32}
+			{item "bullet47 fg" 31}
+		}
+	}
+	{Weaponry
+		("restore_ik_time")
+		{place "gun"
+			{RestoreIKAfterAim}
+			{weapon "m47_32" filling "bullet47 ap" 1}
+			{charger "charger"}
+			{gunner "gunner"}
+			("abm_low")
+		}
+	}
+	
+	{mass 6900}
+	{Chassis
+		("tank_trace" fx("tracks_sm") step(0.4) len(0.4))
+		{Locomotion ("locomotion")
+			{maxspeed   40}
+			{maxSpeedAtMaxTurn 14}
+			{StartTime 28}
+			{TurnTime 14}
+			{TurnStart  1.2}			
+			{TurnRadius 7} 
+    		{TurnStop   0.6}
+			{BrakeTime  1.5}
+			{StopTime   2}
+     		{Gears  0.1 0.25 0.7}
+			{RearGears  0.27}
+		}
+	}
+	{Extension "m4732.mdl"}
+}

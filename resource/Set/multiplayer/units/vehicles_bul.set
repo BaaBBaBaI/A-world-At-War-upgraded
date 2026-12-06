@@ -1,0 +1,91 @@
+;----- Bulgaria -----
+
+
+
+
+;---Button 1---
+
+{"r12_bul"              ("vs" c(60) t(all) 			s(bul) n(2) g(b1) sc(4.00) b(v1) cw(0) cp(0)) {level 1} {cost 65} {fore 1.0}}
+{"np_sdkfz251_bul"      ("vs" c(90) t(all) 			s(bul) n(3) g(b2) sc(12.50) b(v1) cw(0) cp(5)) {level 1} {cost 110} {fore 0.4}}
+
+{"mercedes_bul"	        ("vs" c(60) t(all supply) 	s(bul) n(2) g(b4) sc(2.50)  b(v1) cw(0) cp(5)) {level 1} {cost 50} {fore 1.0}}
+{"mercedes_bul_art"     ("vs" c(60) t(all supply) 	s(bul) n(2) g(b5) sc(7.50)  b(v1) cw(0) cp(5)) {level 1} {cost 150} {fore 1.0}}
+{"mercedes_bul_eng"     ("vs" c(60) t(all supply) 	s(bul) n(2) g(b6) sc(12.50) b(v1) cw(0) cp(5)) {level 1} {cost 150} {fore 0.0}}
+
+
+
+
+;---Button 2---
+
+{"mg08_stan"            ("vs" c(300) t(all cannon)	            s(bul) n(2) g(c1) sc(5.00) b(v2) cw(2) cp(5)) {level 1} {cost 90} {fore 1.0}}
+{"flak38_wheeled_bul"   ("vs" c(300) t(all cannon)	            s(bul) n(2) g(c2) sc(5.00) b(v2) cw(2) cp(7.5)) {level 1} {cost 180} {fore 0.5}}
+
+{"sgrw34_bul"           ("vs" c(0) t(all cannon mediumcan) 	    s(bul) n(2) g(c3) sc(17.50) b(v2) cw(2) cp(5)) {level 1} {cost 280} {fore 1.0}}
+
+{"pak36_bul"       	    ("vs" c(0) t(all cannon) 	            s(bul) n(2) g(c4) sc(6.75)  b(v2) cw(2) cp(5)) {level 1} {cost 120} {fore 0.5}}
+{"pak38_bul"       	    ("vs" c(0) t(all cannon) 	            s(bul) n(2) g(c5) sc(6.75)  b(v2) cw(2) cp(5)) {level 1} {cost 150} {fore 1.0}}
+{"75mm_shneider_bul"    ("vs" c(0) t(all cannon mediumcan) 	    s(bul) n(2) g(c6) sc(11.25) b(v2) cw(2) cp(7)) {level 1} {cost 220} {fore 1.0}}
+{"77mm_fk_96"       	("vs" c(0) t(all cannon) 	            s(bul) n(2) g(c7) sc(6.75)  b(v2) cw(2) cp(5)) {level 1} {cost 360} {fore 1.0}}
+
+{"76mm_obr1927_bul"     ("vs" c(0) t(all artillery) 		    s(bul) n(2) g(c10) sc(35.00) b(v2) cw(0) cp(2)) {level 1} {cost 640} {fore 1.0}}
+{"np_sig33_bul"         ("vs" c(0) t(all artillery heavyart)    s(bul) n(2) g(c11) sc(37.50) b(v2) cw(0) cp(5)) {level 1} {cost 700} {fore 1.0}}
+
+{"sturmpz1"             ("v"  c(0) t(all artillery) 			s(bul) n1(2) n2(1) g(c12) sc(37.50) b(v2) cw(0) cp(10)) {level 1} {cost 800} {fore 1.0}}
+
+
+
+
+;---Button 3--- (Sorted by MP price ascending)
+
+{"l335_bul"             ("v" c(90)  t(all light) 		s(bul) n1(1) n2(1) g(d1) sc(12.50) b(v3) cw(0) cp(2)) {level 1} {cost 120} {fore 0}}
+{"sdkfz223_bul"         ("v" c(90)  t(all light) 		s(bul) n1(1) n2(1) g(d2) sc(9.00)  b(v3) cw(0) cp(5)) {level 1} {cost 180} {fore 0.6}}
+{"pzkpfw35t_bul"        ("v" c(90)  t(all light) 		s(bul) n1(2) n2(1) g(d3) sc(9.00)  b(v3) cw(0) cp(5)) {level 1} {cost 200} {fore 0.6}}
+{"t11_bul"              ("v" c(90)  t(all light) 		s(bul) n1(2) n2(1) g(d4) sc(9.00)  b(v3) cw(0) cp(5)) {level 1} {cost 250} {fore 0.6}}
+{"sdkfz232_bul"         ("v" c(120) t(all light) 		s(bul) n1(2) n2(1) g(d5) sc(12.50) b(v3) cw(0) cp(5)) {level 1} {cost 270} {fore 0}}
+
+
+
+
+;---Button 4---
+
+{"r35_bul"       	    ("v" c(0) t(all medium) 		s(bul) n1(1) n2(1) g(e1) sc(17.50) b(v4) cw(0) cp(10)) {level 1} {cost 250} {fore 1.0}}
+{"h39_bul"  	        ("v" c(0) t(all medium) 		s(bul) n1(1) n2(1) g(e2) sc(17.50) b(v4) cw(0) cp(10)) {level 1} {cost 270} {fore 1.0}}
+{"s35_bul"              ("v" c(0) t(all medium) 		s(bul) n1(2) n2(1) g(e3) sc(22.00) b(v4) cw(0) cp(10)) {level 1} {cost 320} {fore 1.0}}
+
+{"pzb2"                 ("v" c(0) t(all heavy) 	        s(bul) n1(3) n2(1) g(e4) sc(32.50) b(v4) cw(0) cp(12)) {level 1} {cost 380} {fore 1.0}}
+{"pz4g_bul"             ("v" c(0) t(all medium) 		s(bul) n1(3) n2(1) g(e5) sc(21.00) b(v4) cw(0) cp(12)) {level 1} {cost 420} {fore 1.0}}
+{"pzkpfw756"            ("v" c(0) t(all heavy) 			s(bul) n1(3) n2(1) g(e6) sc(30.00) b(v4) cw(0) cp(15)) {level 1} {cost 920} {fore 1.0}}
+
+
+
+
+;---Button 5--- (Sorted by MP price ascending; Romanian TACAM R-2 + OG Jagdpanzer IV/70)
+
+{"m4732_bul"            ("v" c(150) t(all light) 		s(bul) n1(2) n2(1) g(f1) sc(12.50) b(v5) cw(0) cp(0))  {level 1} {cost 230}  {fore 0}}
+{"tacam_r2"             ("v" c(0)   t(all medium) 		s(bul) n1(2) n2(1) g(f2) sc(30.00) b(v5) cw(0) cp(15)) {level 1} {cost 300}  {fore 1.0}}
+{"stug3g_bul"           ("v" c(0)   t(all medium)       s(bul) n1(3) n2(1) g(f3) sc(30.00) b(v5) cw(0) cp(12)) {level 1} {cost 600}  {fore 1.0}}
+{"jagdpanzer_iv_bul"    ("v" c(0)   t(all heavy)        s(bul) n1(3) n2(1) g(f4) sc(55.00) b(v5) cw(0) cp(12)) {level 1} {cost 1050} {fore 1.0}}
+
+
+
+
+;---Button Hero---
+
+{"hero1_bul"            ("i2"   c(60)  t(all hero) s(bul) n1(home_guard:5) n2(home_guard4:3) g(h1) b(hero)) {level 1} {cost 1.0} {fore -0.5}}
+{"hero14_bul"           ("2v"   c(120) c1(horse_scout) c2(horse_trooper) t(all hero) s(bul) n1(scout:1) n2(scout2:1) g(h1) b(hero)) {level 1} {cost 1.0} {fore -0.5}}
+{"hero2_bul"            ("v1"   c(70)  c1(ketten)           t(all hero) s(bul) n1(scout:1) n2(scout2:1) g(h2) b(hero)) {level 1} {cost 2.0} {fore -0.5}}
+{"hero3_bul"            ("i3"   c(120) t(all hero) s(bul) n1(elite4:3) n2(elite5:4) n3(elite6:1) g(h2) b(hero)) {level 1} {cost 2.0} {fore -0.5}}
+{"hero4_bul"            ("v1"   c(120) c1(yag10_29k)        t(all hero) s(bul) n1(tankman:3) n2(tankman2:1) g(h2) b(hero)) {level 1} {cost 2.0} {fore -0.5}}
+
+{"hero5_bul"            ("v4"   c(160) c1(np_sdkfz251_bul)  t(all hero) s(bul) n1(elite:4) n2(elite2:2) n3(elite3:2) n4(elite_at:2) g(h3) b(hero)) {level 1} {cost 3.0} {fore -0.5}}
+{"hero6_bul"            ("v1"   c(180) c1(maresal)          t(all hero) s(bul) n1(tankman:1) n2(tankman2:1) g(h3) b(hero)) {level 1} {cost 3.0} {fore -0.5}}
+{"hero7_bul"            ("i2"   c(180) t(all hero) s(bul) n1(home_guard:4) n2(home_guard3:2) g(h3) b(hero)) {level 1} {cost 3.0} {fore -0.5}}
+
+{"hero8_bul"            ("v2"   c(240) c1(pak40)            t(all hero) s(bul) n1(vehicle_supporter:2) g(h4) b(hero)) {level 1} {cost 4.0} {fore -0.5}}
+{"hero9_bul"            ("v1"   c(300) c1(m9053_bul)        t(all hero) s(bul) n1(tankman:3) n2(tankman2:1) g(h4) b(hero)) {level 1} {cost 4.0} {fore -0.5}}
+{"hero10_bul"           ("v1"   c(480) c1(wespe)            t(all hero) s(bul) n1(tankman:3) n2(tankman2:1) g(h4) b(hero)) {level 1} {cost 4.0} {fore -0.5}}
+
+{"hero11_bul"           ("i2"   c(240) t(all hero) s(bul) n1(radioman:1) n2(smg:2) g(h5) b(hero)) {level 1} {cost 5.0} {fore -0.5}}
+
+{"hero12_bul"           ("v1"   c(360) c1(kv-2_ger)         t(all hero) s(bul) n1(tankman:3) n2(tankman2:1) g(h6) b(hero)) {level 1} {cost 6.0} {fore -0.5}}
+{"hero13_bul"           ("2art" c(330) c1(np_sig33_bul) c2(np_sig33_bul) t(all hero) s(bul) n1(vehicle_supporter:2) n2(vehicle_supporter:2) n3(oficer:1) g(h6) b(hero)) {level 1} {cost 6.0} {fore -0.5}}

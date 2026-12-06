@@ -1,0 +1,31 @@
+{game_entity
+	{Extension "29k_xx.mdl"}
+	{Volume "body"
+	}
+	{Volume "body2"
+	}
+	{Volume "bodyback"
+	}
+	{Volume "cabine"
+	}
+	{Volume "engine"
+	}
+	{Volume "gun_rot"
+	}
+	{Volume "gun"
+	}
+	{Volume "turret"
+	}
+	{Volume "wheelleft1"
+	}
+	{Volume "wheelleft2"
+	}
+	{Volume "wheelleft3"
+	}
+	{Volume "wheelright1"
+	}
+	{Volume "wheelright2"
+	}
+	{Volume "wheelright3"
+	}
+}

@@ -1,0 +1,11 @@
+{item
+	{desc "Trench Spade"}
+	{tag "smallitemin1hand"}
+	{entity "trench_spade"}
+	{inventory
+		{size 4 2}
+		{weight 100}
+		{fsm "stuff"}
+	}
+	{mass 5}
+}

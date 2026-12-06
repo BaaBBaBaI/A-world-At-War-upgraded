@@ -1,0 +1,6 @@
+{material bump
+	{diffuse "rom_diffuse"}
+	{specular "rom_specular"}
+	{color "97 97 97 7"}
+	{blend blend}
+}

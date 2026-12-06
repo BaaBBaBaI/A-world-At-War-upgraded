@@ -1,0 +1,9 @@
+{moto
+	(include "moto.inc")
+	{extender "inventory"
+		{Box
+			{item "fm_24-29_t" filled {user "mgun"}}
+		}
+	}
+	{texmod "ally3"}
+}

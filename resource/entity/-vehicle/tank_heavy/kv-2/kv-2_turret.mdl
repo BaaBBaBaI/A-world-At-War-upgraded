@@ -1,0 +1,304 @@
+;Exported by: Dmitry
+;Date:        Sun Sep 13 14:24:43 2015
+;File:        C:\Users\Dmitry\Documents\3dsMax\scenes\KV-2.max
+{Skeleton
+	{animation
+		{sequence "fire"}
+		{sequence "open" {resume}}
+		{sequence "open2" {resume}}
+	}
+	{bone "basis"
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{bone "body_base"
+			{parameters "ID=body;"}
+			{Matrix34
+				0	1	0
+				-1	0	0
+				0	0	1
+				0	0	0
+			}
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;modded KV2 turret;
+			{bone revolute "turret"
+				{parameters "ID=turret;"}
+				{speed 0.001}
+				{Position 0	0	0}
+				{VolumeView "turret.ply"}
+				{bone revolute "mantlet"
+					{parameters "ID=gun;"}
+		                	{limits -7 15}
+					{speed 0.003}
+					{Matrix34
+						0	0	1
+						0	1	0
+						-1	0	0
+						0	-18.2874	16.811
+					}
+					{VolumeView "mantlet.ply"}
+					{bone "gun"
+						{parameters "ID=gun;"}
+						{Matrix34
+							0	0	-1
+							0	1	0
+							1	0	0
+							0.374016	-18.4925	-0.0467783
+						}
+						{VolumeView "gun.ply"}
+						{bone "foresight1"
+							{Matrix34
+								0	-1	0
+								1	0	0
+								0	0	1
+								-0.0144349	-28.3139	0.0151062
+							}
+							{bone revolute "idf_fire"
+								{limits 8 8}
+								{Matrix34
+									1	0	0
+									0	0	1
+									0	-1	0
+									0	0	0
+								}
+							}
+						}
+					}
+					{bone "visor1"
+						{Matrix34
+							0	-1	0
+							0	0	-1
+							1	0	0
+							1.87181	-19.153	-3.5977
+						}
+					}
+					{bone "foresight3"
+						{Matrix34
+							0	-1	0
+							0	0	-1
+							1	0	0
+							4.90281	-10.3924	5.98815
+						}
+					}
+				}
+				{bone "cover1"
+					{Position -7.61832	32.6138	15.9337}
+					{VolumeView "cover1.ply"}
+				}
+				{bone revolute "mgun_turret_t"
+				{limits -15 15}
+				{terminator}
+				{parameters "ID=turret;"}
+					{Matrix34
+						0	1	0
+						0	0	1
+						1	0	0
+						10.5397	33.3177	19.7204
+					}
+					{bone revolute "mgun_turret"
+				        {limits -15 15}
+				        {parameters "ID=turret;"}
+						{Matrix34
+							0	0	1
+							1	0	0
+							0	1	0
+							0	0	-1.14441e-005
+						}
+						{VolumeView "mgun_turret.ply"}
+						{bone "foresight6"
+							{Matrix34
+								0	1	0
+								-1	0	0
+								0	0	1
+								-0.25856	6.86858	-0.402218
+							}
+						}
+						{bone "visor11"
+							{Matrix34
+								0	1	0
+								-1	0	0
+								0	0	1
+								-0.253769	1.31578	0.971329
+							}
+						}
+					}
+				}
+				{bone "cover2"
+					{Position -6.55345	5.75385	26.8769}
+					{VolumeView "cover2.ply"}
+				}
+				{bone "shieldl6"
+				{parameters "ID=shieldl6;"}
+					{Matrix34
+						-0.338755	-0.940875	0
+						0	0	1
+						0.940875	-0.338754	0
+						17.069	-10.4393	7.01598
+					}
+					{VolumeView "ekran_turret4_kv-2.ply"}
+					{bone "shieldl10"
+				        {parameters "ID=shieldl10;"}
+						{Matrix34
+							0.940875	0	0.338755
+							0.338755	0	-0.940875
+							0	1	0
+							10.1963	8.24085	-0.404723
+						}
+						{VolumeView "ekran_turret6_kv-2.ply"}
+					}
+				}
+				{bone "shieldl9"
+				{parameters "ID=shieldl9;"}
+					{Matrix34
+						0.0860778	-0.996288	0
+						0	0	1
+						0.996288	0.0860778	0
+						17.313	14.0286	10.2247
+					}
+					{VolumeView "ekran_turret5_kv-2.ply"}
+				}
+				{bone "shieldr10"
+				{parameters "ID=shieldr10;"}
+					{Position -0.477178	-20.4462	2.69256}
+					{VolumeView "ekran_turret7_kv-2.ply"}
+				}
+				{bone "shieldr8"
+					{parameters "ID=shieldr8;"}
+					{Matrix34
+						0.338755	-0.940875	0
+						0	0	1
+						-0.940875	-0.338754	0
+						-17.0466	-10.4392	7.01598
+					}
+					{VolumeView "ekran_turret4_kv-2.ply"}
+					{bone "shieldr9"
+						{Matrix34
+							0.940875	0	0.338754
+							0.338755	0	-0.940875
+							0	1	0
+							10.1963	8.24085	-0.404724
+						}
+						{VolumeView "ekran_turret6_kv-2.ply"}
+					}
+				}
+				{bone "shieldr7"
+					{parameters "ID=shieldr7;"}
+					{Matrix34
+						-0.086078	-0.996288	0
+						0	0	1
+						-0.996288	0.086078	0
+						-17.2905	14.0286	10.2247
+					}
+					{VolumeView "ekran_turret5_kv-2.ply"}
+				}
+			}
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;modded KV2 turret end;
+		}
+		{bone "emit1"
+			{Matrix34
+				-1	0	0
+				0	-1	0
+				0	0	1
+				0	0	-40
+			}
+		}
+	}
+}
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;turret shields;;;;;;;;;;;;;;;
+{Volume "shieldr7"
+	{Box 33.7961 1.5183 23.7795}
+	{Bone "shieldr7"}
+	{Matrix34
+		0.985181	0	-0.171517
+		0.171517	0	0.985182
+		0	1	0
+		-3.79607	4.90989	-35.0776
+	}
+}
+{Volume "shieldr8"
+	{Box 19.1068 0.649606 28.3071}
+	{Bone "shieldr8"}
+	{Matrix34
+		0.770491	0	0.637451
+		-0.637451	0	0.770491
+		0	1	0
+		12.2974	5.85277	-31.8672
+	}
+}
+{Volume "shieldr9"
+	{Box 3.27122 0.649606 20.0591}
+	{Bone "shieldr9"}
+	{Matrix34
+		0	-1	0
+		-1	0	0
+		0	0	1
+		0.616286	25.149	1.7317
+	}
+}
+{Volume "shieldr10"
+	{Box 26.7913 0.649606 8.24537}
+	{Bone "shieldr10"}
+	{Position 0.476858	-0.0654392	0.145325}
+}
+{Volume "shieldl9"
+	{Box 33.7961 1.5183 23.7795}
+	{Bone "shieldl9"}
+	{Matrix34
+		0.985182	0	-0.171516
+		0.171516	0	0.985182
+		0	1	0
+		-3.79616	4.90989	-35.0778
+	}
+}
+{Volume "shieldl10"
+	{Box 3.27122 0.649606 20.0591}
+	{Bone "shieldl10"}
+	{Matrix34
+		0	-1	0
+		-1	0	0
+		0	0	1
+		0.616136	25.149	1.73171
+	}
+}
+{Volume "shieldl6"
+	{Box 19.1068 0.649606 28.3071}
+	{Bone "shieldl6"}
+	{Matrix34
+		0.770491	0	0.637451
+		-0.637452	0	0.770491
+		0	1	0
+		12.2972	5.85278	-31.8673
+	}
+}
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;turret shields end;;;;;;;;;;;;;;;
+{Volume "turret"
+	{Polyhedron "turret1.vol"}
+	{Bone "turret"}
+	{Orientation
+		0	-1	0
+		1	0	0
+		0	0	1.15
+	}
+	{Position 18	-2	5};左右，前后，上下
+}
+{Volume "mantlet"
+	{Polyhedron "mantlet.vol"}
+	{Bone "mantlet"}
+	{Orientation
+		0	-1.25	0
+		1	0	0
+		0	0	1.25
+	}
+	{Position 2	-3	0.5};上下，前后，左右
+}
+{Volume "gun"
+	{Cylinder 2.35358 52.656}
+	{Bone "gun"}
+	{Matrix34
+		1	0	0
+		0	0	1
+		0	-1	0
+		0	0	0
+	}
+}

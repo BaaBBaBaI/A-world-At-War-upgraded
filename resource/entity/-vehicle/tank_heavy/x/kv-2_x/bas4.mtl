@@ -1,0 +1,7 @@
+{material bump
+	{diffuse "/entity/-vehicle/tank_heavy/x/kv-3_x/for_kv-1_e_x"}
+	{bump "/entity/-vehicle/tank_heavy/kv-3/for_kv-1_e_nm"}
+	{specular "/entity/-vehicle/tank_heavy/kv-3/for_kv-1_e_sm"}
+	{color "229 229 229 152"}
+	{blend test}
+}

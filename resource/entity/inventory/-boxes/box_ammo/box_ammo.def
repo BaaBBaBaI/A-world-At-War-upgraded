@@ -1,0 +1,28 @@
+{game_entity
+	(include "/properties/stuff.ext")
+	{collider "stuff.construction"}
+	{props "-steel" "wood" "fence" "construction" "inventory_box" "spread_items" "ammo_box"}
+	{extender "inventory"
+		{box
+			{weight 100}
+			{size 4 3}
+			{clear}
+		}
+	}
+	
+	(include "/properties/resupply_generic.inc")
+	("para_ammo")
+	
+	{Volume "body"
+		{thickness 1}
+		{able {touch}}
+	}
+	
+	{lodclass "decor_small"}
+	
+	{extender "stuff"
+		{item "box_ammo"}
+	}
+	
+	{Extension "box_ammo.mdl"}
+}

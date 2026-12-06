@@ -1,0 +1,8 @@
+{game_entity
+	{Extension "ketten_xx.mdl"}
+	{Volume "Body"
+		{tags "body"}
+		{component "body"}
+		{thickness 5}   
+	}
+}

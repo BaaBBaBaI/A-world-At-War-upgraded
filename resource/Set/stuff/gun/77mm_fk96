@@ -1,0 +1,12 @@
+{from "pattern gun" ; "77mm_fk_96"
+	{filling "bullet77_eng"}
+	{fireSound "gun/50to76_cal/75mm_kwk40"}
+	{reloadSound "gun_r03"}
+	{rechargeTime 5}
+	{range 120 130}
+	("speed" s(465))
+	("caliber_medium")
+	{projectileDamage 122}
+	{projectileDamageTable {10 122} {30 116} {70 102} {130 72}}
+	("accuracy_medium")
+}

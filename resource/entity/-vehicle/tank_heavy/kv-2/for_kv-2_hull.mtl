@@ -1,0 +1,7 @@
+{material bump
+	{diffuse "kv2"}
+	{bump "kv2_nm"}
+	{specular "kv2_sp"}
+	{color "229 229 229 152"}
+	{blend test}
+}

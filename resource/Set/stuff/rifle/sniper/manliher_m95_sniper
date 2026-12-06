@@ -1,0 +1,13 @@
+{from "pattern sniper_rifle"
+	{filling "ammo rifle" 5}
+	{entity "manliher_m1895_sniper"}
+	{fireSound "rifle/mosin_sniper"}
+	{reloadSound "springfield_reload"}
+
+	{recoveryTime 2.0}
+	{rechargeTime 3.02}
+	
+	("speed" s(755))
+	("accuracy_boost")
+	{tag "bolt"}
+}

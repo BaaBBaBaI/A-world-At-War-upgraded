@@ -1,0 +1,21 @@
+{from "pattern gun"      ; "bdr_g1b_1934"
+	{desc "75mm Shneider"}
+	{filling "bullet75"}
+	{fireSound "gun/75mm_SA35_L17"}
+	{reloadSound "gun_r03"}
+	{rechargeTime 4.3}
+	("range_light_howitzer")
+	("speed" s(577))
+	{parameters "apcr"	
+		{range 90 100}
+	}
+	{parameters "ap"	
+		{range 140 150}
+	}
+	{parameters "fg"	
+		{range 120 130}
+	}
+	("caliber_medium")
+	{projectileDamage 66}
+	{gravity 30}
+}

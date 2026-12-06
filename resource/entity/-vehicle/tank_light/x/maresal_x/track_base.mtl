@@ -1,0 +1,6 @@
+{material bump
+	{diffuse "$/animation/maresal_track"}
+	{specular "$/animation/maresal_track_sp"}
+	{color "229 229 229 25"}
+	{blend test}
+}

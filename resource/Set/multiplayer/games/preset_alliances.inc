@@ -6,6 +6,7 @@
 				{armies "fin"}
 				{armies "hun"}
 				{armies "ger2"}
+				{armies "bul"}
 				{icon "/interface/pages/multi/flag_axis"}
 			}
 			{"allies"

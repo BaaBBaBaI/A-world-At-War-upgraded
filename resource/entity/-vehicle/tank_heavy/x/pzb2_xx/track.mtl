@@ -1,0 +1,7 @@
+{material bump
+	{diffuse "B1_track_AM"}
+	{bump "B1_track_Normal"}
+	{specular "B1_track_Metalness"}
+	{color "229 229 229 25"}
+	{blend test}
+}

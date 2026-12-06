@@ -1,0 +1,10 @@
+{from "pattern gun" ; "np_sig33_bul"
+	{filling "bullet150 fg" 4}
+	{fireSound "gun/howitzer/152mm_ml20"}
+	{reloadSound "tankgun_r04"}
+	("range_heavy_howitzer")
+	{speed 360}
+	{gravity 25}
+	{recoveryTime 4.5}
+	{rechargeTime 45}
+}

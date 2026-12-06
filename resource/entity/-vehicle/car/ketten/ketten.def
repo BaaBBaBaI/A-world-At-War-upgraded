@@ -1,0 +1,94 @@
+{game_entity
+	;© 2008 Zeke Wolff & Ngvede.
+	(include "/properties/car.ext")
+	(include "/properties/selection/vehicle.inc"  scale(1.0))
+	{Extension "ketten.mdl"}
+	{Props "explosion_throw_crew" "vehicle" "car" "wheeled" "vision_vehicle_low"}
+	{able "emit_on_attack"}
+
+	{PatherId "vehicle.small"}
+	;{obstacleID "car" "operatable"}
+	;{obstacleID "car_empty" "empty"}
+	;{obstacleID "car_broken" "broken"}
+
+
+	("wheel" args "wheel0")
+	("tracks")
+
+	{volume "fuel"
+		{tags "explosive"}
+		{thickness 1}
+	}
+
+	{component "body"
+		{RepairTime 25}
+	}
+	{component "engine"
+		{RepairTime 15}
+	}
+	{component "wheel0"
+		{RepairTime 15}
+	}
+
+	{volume "body"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "engine"
+		{thickness 0.3}
+	}
+	{sensor
+		{Visor "driver"
+			{vision "moto_crew"}
+			{bone "visor1"}
+		}
+		{Visor "passenger"
+			{vision "moto_crew"}
+			{bone "visor2"}
+		}  
+	}
+	{Placer
+	{place "driver" {Group "driver"} {LinkBone "driver"} {visor "driver"} {turnoff {sensor}{shadow}}}
+	{place "passenger" {Group "driver"} {LinkBone "passenger"} {visor "passenger"} {turnoff {sensor}{shadow}}}
+	}
+
+	{boarder
+	{door "emit1"}
+	{door "emit2"}
+	
+	{anm "driver" {forward  {end "seat_driver_moto"}}}
+	{anm "passenger" {forward  {end "seat_passenger"}}}
+
+	{link "emit1" "driver"    {anm "driver"} {forward putoff} {reverse puton}}
+	{link "emit2" "passenger" {anm "passenger"} {forward putoff} {reverse puton}}
+	}
+
+
+	{Chassis
+		{FuelBag
+			{volume 42}
+			{rate 0.52}
+			{remain 42}
+			{fuel "fuel"}
+		}
+		{Locomotion ("locomotion")
+			{MaxSpeed 36}
+			{StartTime 5}
+		}
+		{speed
+			{normal 15}
+		}
+		; left track must be first
+		("tank_trace" fx("tracks_sm2") step(0.15) len(0.13))
+		{Track "w1"
+	   		{Tracer
+    				{View "tracewheel03a"}
+    				{Bone "FXtrace1"}
+	    			{Step 0.07}
+    			}
+    		}
+		
+	}
+	{mass 500}
+
+}

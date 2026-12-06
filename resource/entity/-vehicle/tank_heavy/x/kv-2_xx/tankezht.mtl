@@ -1,0 +1,6 @@
+{material bump
+	{diffuse "/entity/-vehicle/tank_heavy/kv-2/tankezht"}
+	{bump "/entity/-vehicle/tank_heavy/kv-2/tankezht_nm"}
+	{color "229 229 229 25"}
+	{blend none}
+}

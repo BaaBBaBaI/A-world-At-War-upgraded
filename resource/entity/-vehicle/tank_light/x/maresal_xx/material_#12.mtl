@@ -1,0 +1,6 @@
+{material bump
+	{diffuse "maresal_xx"}
+	{specular "$/model/maresal_sp"}
+	{color "229 229 229 25"}
+	{blend test}
+}

@@ -1,0 +1,312 @@
+;Exported by: Mark
+;Date:        Sun Feb 01 13:37:20 2015
+;File:        C:\Users\Mark\Documents\3dsMax\scenes\77mm_fk.max
+{Skeleton
+	{animation
+		{sequence "recoil" {speed 0.66}}
+		{sequence "close" {speed 0.7}}
+	}
+	{bone revolute "basis"
+		{parameters "wheelradius=0.5;"}
+		{speed 0.003}
+		{Orientation
+			0.9	0	0
+			0	-0.9	0
+			0	0	0.9
+		}
+		{bone "emit3"
+			{Matrix34
+				0	-1.111111111	0
+				1.111111111	0	0
+				0	0	1.111111111
+				-31.4062	14.3477	0
+			}
+		}
+		{bone "emit4"
+			{Matrix34
+				0	1.111111111	0
+				-1.111111111	0	0
+				0	0	1.111111111
+				-31.4062	-14.8575	0
+			}
+		}
+		{bone "driver3"
+			{Matrix34
+				1.111111111	0	0
+				0	1.111111111	0
+				0	0	1.111111111
+				 -37.1675	-7.72528	0
+			}
+		}
+		{bone "driver4"
+			{Matrix34
+				1.111111111	0	0
+				0	1.111111111	0
+				0	0	1.111111111
+				-36.5319	7.62002	0
+			}
+		}
+		{bone "commander1"
+			{Matrix34
+				1.111111111	0	0
+				0	1.111111111	0
+				0	0	1.111111111
+				-2.87846	-27.1642	0
+			}
+		}
+		{bone "commander2"
+			{Matrix34
+				0.77456	-0.796633333	0
+				0.796633333	0.77456	0
+				0	0	1.11111111
+				-43.0842	9.88755	0
+			}
+		}
+		{bone "body"
+			{parameters "ID=body;"}
+			{Matrix34
+				1	0	0
+				0	1	0
+				0	0	1
+				-13.0415	0.295494	7.59705
+			}
+			{VolumeView "body.ply"}
+			{bone "pivot_front"
+				{Position 41.7105	-0.295494	-7.59705}
+				{bone revolute "wheell"
+					{parameters "ID=wheelleft;Wheelradius=0.6;"}
+					{Matrix34
+						1	-3.90036e-005	0
+						0	0	-1
+						3.81207e-005	1	0
+						-15.7276	17.0294	14.2296
+					}
+					{VolumeView "wheell.ply"}
+					{bone "fxtracel1"
+						{Matrix34
+							-1	0	0
+							0	-1	0
+							0	0	1
+							0.284169	14.1311	-0.00737381
+						}
+					}
+				}
+				{bone revolute "wheelr"
+					{parameters "ID=wheelright;Wheelradius=0.6;"}
+					{Matrix34
+						1	-3.90036e-005	0
+						0	0	-1
+						3.81207e-005	1	0
+						-15.7277	-16.625	14.2305
+					}
+					{VolumeView "wheelr.ply"}
+					{bone "fxtracer1"
+						{Matrix34
+							-1	0	0
+							0	-1	0
+							0	0	1
+							0.284882	14.131	-0.0921974
+						}
+					}
+				}
+			}
+			{bone "pivot_back"
+				{Position -14.1059	-0.295494	-7.59705}
+			}
+			{bone "detail2"
+				{Matrix34
+					0.99994	-0.0109724	0
+					-0.0109724	0.99994	0
+					0	0	1
+					27.033	9.06792	10.4334
+				}
+				{VolumeView "detail2.ply"}
+			}
+			{bone "detail1"
+				{Position 21.201	-9.57107	12.1276}
+				{VolumeView "detail1.ply"}
+			}
+			{bone "shield"
+				{parameters "ID=shield;"}
+				{Position 21.7262	-0.14153	13.2072}
+				{VolumeView "shield.ply"}
+				{bone revolute "gun_rot"
+					{parameters "ID=gun;"}
+					{limits -6 20}
+					{speed 0.004}
+					{Matrix34
+						1	0	0
+						0	0	1
+						0	-1	0
+						4.9839	-0.157381	-4.18105
+					}
+					{VolumeView "gun_rot.ply"}
+					{bone "gun"
+						{parameters "ID=gun;"}
+						{Matrix34
+							1	0	0
+							0	0	-1
+							0	1	0
+							3.22557	5.52466	0.442724
+						}
+						{VolumeView "gun.ply"}
+						{bone "foresight1"
+							{Matrix34
+								1	0	0
+								0	0	1
+								0	-1	0
+								22.7175	0.418831	-1.13022
+							}
+						}
+						{bone "fx_invers"
+							{Matrix34
+								-1	0	0
+								0	0	1
+								0	1	0
+								-20.3592	0.418831	-1.13022
+							}
+						}
+						{bone "visor"
+							{Matrix34
+								1	0	0
+								0	0	1
+								0	-1	0
+								-5.85966	0.418831	-1.13022
+							}
+						}
+						{bone "visor2"
+							{Matrix34
+								1	0	0
+								0	0	1
+								0	-1	0
+								-5.85966	0.418831	-1.13022
+							}
+						}
+					}
+				}
+			}
+			{bone "emit1"
+				{Matrix34
+					0	1.111111111	0
+					-1.111111111	0	0
+					0	0	1.111111111
+					5.57103	-26.5671	-7.59705
+				}
+			}
+			{bone "emit2"
+				{Matrix34
+					0	-1.111111111	0
+					1.111111111	0	0
+					0	0	1.111111111
+					6.19528	23.5823	-7.59705
+				}
+			}
+			{bone "seat1"
+				{Matrix34
+					-0.35576	1.032788889	-0.203347778
+					-1.01984	-0.391336667	-0.203346667
+					-0.260633333	0.121535556	1.073251111
+					1.96147	4.11438	-10.7794
+				}
+			}
+			{bone "seat2"
+				{Matrix34
+					-0.277238889	-1.067283333	-0.136431111
+					1.062914444	-0.293544444	0.136432222
+					-0.167094444	-0.096470889	1.094231111
+					-17.3582	-0.855381	-14.8745
+				}
+			}
+			{bone "link1"
+				{Matrix34
+					-1	0	0
+					0	0	1
+					0	1	0
+					-27.6731	-0.156688	-4.1537
+				}
+			}
+		}
+		{bone "driver1"
+			{Matrix34
+				1.111111111	0	0
+				0	1.111111111	0
+				0	0	1.111111111
+				 -10.3996	19.099	0
+			}
+		}
+		{bone "driver2"
+			{Matrix34
+				1.111111111	0	0
+				0	1.111111111	0
+				0	0	1.111111111
+				-10.8106	-23.0068	0
+			}
+		}
+		{bone "commander"
+			{Matrix34
+				1.111111111	0	0
+				0	1.111111111	0
+				0	0	1.111111111
+				-7.35754	-11.4087	0
+			}
+		}
+		{bone "gunner"
+			{Matrix34
+				1.111111111	0	0
+				0	1.111111111	0
+				0	0	1.111111111
+				-14.6415	9.92197	0
+			}
+		}
+	}
+}
+{Volume "body"
+	{Polyhedron "body.vol"}
+	{Bone "body"}
+	{Matrix34
+		-1	0	0
+		0	0	1
+		0	1	0
+		-2.01794	-0.156688	5.78629
+	}
+}
+{Volume "gun"
+	{Cylinder 1.70634 7.49225}
+	{Bone "gun"}
+	{Matrix34
+		0	-1.07407	0
+		0	0	1.07407
+		-5.71921	0	0
+		1.46606	0.584946	-1.17744
+	}
+}
+{Volume "shield"
+	{Polyhedron "shield.vol"}
+	{Bone "shield"}
+	{Matrix34
+		-0.983207	0	-0.182495
+		-0.182495	0	0.983207
+		0	1	0
+		-0.707089	-15.1944	1.62517
+	}
+}
+{Volume "wheell"
+	{Cylinder 16.5132 2.5641}
+	{Bone "wheell"}
+	{Matrix34
+		-0.877762	0.0479138	0
+		-0.0479143	-0.877762	0
+		0	0	0.889184
+		0.00443914	-0.371274	-0.176272
+	}
+}
+{Volume "wheelr"
+	{Cylinder 16.5132 2.5641}
+	{Bone "wheelr"}
+	{Matrix34
+		-0.877762	0.0479138	0
+		-0.0479143	-0.877762	0
+		0	0	0.889184
+		0.00446775	-0.370792	-0.225835
+	}
+}

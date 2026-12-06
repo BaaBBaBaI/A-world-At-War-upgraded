@@ -1,0 +1,6 @@
+{game_entity
+	{Extension "ger_sniper2.mdl"}
+	{tag "ger soldier"}
+
+	{texmod "d"}
+}

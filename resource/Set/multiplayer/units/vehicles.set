@@ -238,4 +238,5 @@
     (include "vehicles_pol.set")
 	(include "vehicles_ita.set")
 	(include "vehicles_chn.set")
+	(include "vehicles_bul.set")
 	(include "vehicles_x.set")

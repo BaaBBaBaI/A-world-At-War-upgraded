@@ -1,0 +1,7 @@
+{material bump
+	{diffuse "tankezht"}
+	{bump "tankezht_nm"}
+	{specular "tankezht_sp"}
+	{color "229 229 229 128"}
+	{blend none}
+}

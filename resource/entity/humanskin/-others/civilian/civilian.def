@@ -1,0 +1,4 @@
+{Game_entity
+	{Extension "civilian.mdl"}
+	{tag "civilian"}
+}

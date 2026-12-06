@@ -1,0 +1,4 @@
+{material simple
+	{diffuse "/entity/-vehicle/tank_heavy/kv-3/for_names"}
+	{blend test}
+}

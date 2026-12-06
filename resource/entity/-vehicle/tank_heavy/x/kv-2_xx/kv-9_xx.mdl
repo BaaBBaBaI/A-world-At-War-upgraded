@@ -1,0 +1,177 @@
+;Exported by: Dmitry
+;Date:        Sun Sep 13 18:01:07 2015
+;File:        C:\Users\Dmitry\Documents\3dsMax\scenes\kv-2_crash.max
+{Skeleton
+	{bone "basis"
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{bone "body"
+			{Matrix34
+				0	1	0
+				-1	0	0
+				0	0	1
+				0.984252	-0.0393701	7.99213
+			}
+			{VolumeView "body.ply"}
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;modded turret;
+			{bone revolute "turret"
+				{Position 0	-9	24.5}
+				{parameters "ID=turret;"}
+				{VolumeView "turret_1942.ply"}
+				{bone revolute "mantlet"
+					{parameters "ID=gun;"}
+					{Matrix34
+						0	0	1
+						0	1	0
+						1	0	0
+						-1.5	-16.25	10
+					}
+					{VolumeView "mantlet_u11.ply"}
+					{bone "gun"
+						{parameters "ID=gun;"}
+						{Matrix34
+							0	0	-1
+							0	1	0
+							1	0	0
+							0	-18.4925	-0.0467783
+						}
+						{bone "gun_barrel"
+							{parameters "ID=gun;"}
+							{Position -0.5	10	0.1};左右 前后 上下
+							{VolumeView "gun_u11.ply"}
+						}
+					}
+				}
+				{bone "fxfire3"
+					{Matrix34
+						0	-1	0
+						1	0	0
+						0	0	1
+						-0.0226592	10.364	15.4329
+					}
+				}
+			}
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;modded turret end;
+		}
+		{bone "wheelsr"
+			{Matrix34
+				0	1	0
+				-1	0	0
+				0	0	1
+				0.984252	-26.2402	7.12598
+			}
+			{VolumeView "wheelsr.ply"}
+			{bone "trackr"
+				{Position -0.0590572	0.984343	-7.12598}
+				{VolumeView "trackr.ply"}
+			}
+		}
+		{bone "wheelsl"
+			{Matrix34
+				0	1	0
+				-1	0	0
+				0	0	1
+				0.984252	26.6732	7.12598
+			}
+			{VolumeView "wheelsl.ply"}
+			{bone "trackl"
+				{Position -0.570864	0.984275	-7.12598}
+				{VolumeView "trackl.ply"}
+			}
+		}
+	}
+}
+{Volume "body1"
+	{Polyhedron "body1.vol"}
+	{Bone "body"}
+	{Orientation
+		0	-1	0
+		1	0	0
+		0	0	1
+	}
+	{Position 0	-19.25	19.5};左右，前后，上下
+}
+{Volume "body2"
+	{Polyhedron "body2.vol"}
+	{Bone "body"}
+	{Orientation
+		0	-1	0
+		1	0	0
+		0	0	1
+	}
+	{Position 0	-12.5	7.5}
+}
+{Volume "body3"
+	{Polyhedron "body3.vol"}
+	{Bone "body"}
+	{Orientation
+		0	-1	0
+		1	0	0
+		0	0	1
+	}
+	{Position 0	-12.5	0.15}
+}
+{Volume "trackright"
+	{Polyhedron "trackright.vol"}
+	{Bone "wheelsr"}
+	{Matrix34
+		0	-1	0
+		1	0	0
+		0	0	1
+		6	6	5
+	}
+}
+{Volume "trackleft"
+	{Polyhedron "trackright.vol"}
+	{Bone "wheelsl"}
+	{Matrix34
+		0	-1	0
+		1	0	0
+		0	0	1
+		5	6	5
+	}
+}
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;turrt;;;;;;;;;;;;;;;
+{Volume "gun"
+	{Polyhedron "220fh_gun.vol"}
+	{Bone "gun_barrel"}
+	{Matrix34
+		0	0	1.5
+		1.5	0	0
+		0	-1	0
+		0	9.5	0
+	}
+}
+{Volume "mantlet";主体
+	{Polyhedron "220fh_mantlet1.vol"}
+	{Bone "mantlet"}
+	{Matrix34
+		0	0	1
+		0	1	0
+		1	0	0
+		-7.5	17.5	2;上下 前后 左右
+	}
+}
+{Volume "turret"
+	{Polyhedron "kv1942_turret1.vol"}
+	{Bone "turret"}
+	{Matrix34
+		0	-0.95	0
+		0.95	0	0
+		0	0	1
+		20	-3.5	7;左右 前后 上下
+	}
+}
+{Volume "turret1"
+	{Polyhedron "kv1942_turret2.vol"}
+	{Bone "turret"}
+	{Matrix34
+		0	-0.95	0
+		0.95	0	0
+		0	0	1
+		20	-3.5	7
+	}
+}

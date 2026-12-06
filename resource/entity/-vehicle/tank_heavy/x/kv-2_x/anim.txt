@@ -1,0 +1,621 @@
+-= Animation: fire, Node body =-
+	Frame 110 {
+		Visibility 1
+		Position	0.984252	-0.0393701	7.99213
+		Orientation	0 0 -0.707107 0.707107
+	}
+	Frame 111 {
+		Orientation	0.00119315 0.00119315 -0.707106 0.707106
+	}
+	Frame 112 {
+		Orientation	0.00417599 0.00417599 -0.707094 0.707094
+	}
+	Frame 113 {
+		Orientation	0.00805356 0.00805356 -0.707061 0.707061
+	}
+	Frame 114 {
+		Orientation	0.0119309 0.0119309 -0.707006 0.707006
+	}
+	Frame 115 {
+		Orientation	0.0149132 0.0149132 -0.70695 0.706949
+	}
+	Frame 116 {
+		Orientation	0.0161061 0.0161061 -0.706923 0.706923
+	}
+	Frame 117 {
+		Orientation	0.0155538 0.0155538 -0.706936 0.706936
+	}
+	Frame 118 {
+		Orientation	0.0140738 0.0140738 -0.706967 0.706967
+	}
+	Frame 119 {
+		Orientation	0.0119309 0.0119309 -0.707006 0.707006
+	}
+	Frame 120 {
+		Orientation	0.00939022 0.00939022 -0.707044 0.707044
+	}
+	Frame 121 {
+		Orientation	0.00671687 0.00671687 -0.707075 0.707075
+	}
+	Frame 122 {
+		Orientation	0.00417599 0.00417599 -0.707094 0.707094
+	}
+	Frame 123 {
+		Orientation	0.00203276 0.00203277 -0.707104 0.707104
+	}
+	Frame 124 {
+		Orientation	0.000552382 0.000552382 -0.707107 0.707107
+	}
+	Frame 125 {
+		Orientation	0 0 -0.707107 0.707107
+	}
+	Frame 140 {
+		Visibility 1
+		Position	0.984252	-0.0393701	7.99213
+		Orientation	0 0 -0.707107 0.707107
+	}
+-= Animation: start, Node body =-
+	Frame 0 {
+		Visibility 1
+		Position	0.984252	-0.0393701	7.99213
+		Orientation	0 0 -0.707107 0.707107
+	}
+	Frame 1 {
+		Orientation	0.000283087 0.000283087 -0.707107 0.707107
+	}
+	Frame 2 {
+		Orientation	0.00107573 0.00107573 -0.707106 0.707106
+	}
+	Frame 3 {
+		Orientation	0.002293 0.002293 -0.707103 0.707103
+	}
+	Frame 4 {
+		Orientation	0.00384997 0.00384997 -0.707096 0.707096
+	}
+	Frame 5 {
+		Orientation	0.00566169 0.00566169 -0.707084 0.707084
+	}
+	Frame 6 {
+		Orientation	0.00764321 0.00764321 -0.707065 0.707065
+	}
+	Frame 7 {
+		Orientation	0.00970959 0.0097096 -0.70704 0.70704
+	}
+	Frame 8 {
+		Orientation	0.0117759 0.0117759 -0.707009 0.707009
+	}
+	Frame 9 {
+		Orientation	0.0137572 0.0137572 -0.706973 0.706973
+	}
+	Frame 10 {
+		Orientation	0.0155686 0.0155686 -0.706935 0.706935
+	}
+	Frame 11 {
+		Orientation	0.0171251 0.0171251 -0.706899 0.706899
+	}
+	Frame 12 {
+		Orientation	0.018342 0.018342 -0.706869 0.706869
+	}
+	Frame 13 {
+		Orientation	0.0191344 0.0191344 -0.706848 0.706848
+	}
+	Frame 14 {
+		Orientation	0.0194174 0.0194174 -0.70684 0.70684
+	}
+	Frame 15 {
+		Orientation	0.0185317 0.0185317 -0.706864 0.706864
+	}
+	Frame 16 {
+		Orientation	0.0161275 0.0161275 -0.706923 0.706923
+	}
+	Frame 17 {
+		Orientation	0.0125842 0.0125842 -0.706995 0.706995
+	}
+	Frame 18 {
+		Orientation	0.00828121 0.00828121 -0.707058 0.707058
+	}
+	Frame 19 {
+		Orientation	0.00359819 0.00359819 -0.707098 0.707098
+	}
+	Frame 20 {
+		Orientation	-0.00108499 -0.00108499 -0.707106 0.707106
+	}
+	Frame 21 {
+		Orientation	-0.00538841 -0.00538842 -0.707086 0.707086
+	}
+	Frame 22 {
+		Orientation	-0.00893227 -0.00893227 -0.70705 0.70705
+	}
+	Frame 23 {
+		Orientation	-0.0113369 -0.0113369 -0.707016 0.707016
+	}
+	Frame 24 {
+		Orientation	-0.0122228 -0.0122228 -0.707001 0.707001
+	}
+	Frame 25 {
+		Orientation	-0.0112689 -0.0112689 -0.707017 0.707017
+	}
+	Frame 26 {
+		Orientation	-0.00875402 -0.00875403 -0.707053 0.707053
+	}
+	Frame 27 {
+		Orientation	-0.00519832 -0.00519833 -0.707088 0.707088
+	}
+	Frame 28 {
+		Orientation	-0.00112212 -0.00112213 -0.707106 0.707106
+	}
+	Frame 29 {
+		Orientation	0.00295411 0.00295411 -0.707101 0.707101
+	}
+	Frame 30 {
+		Orientation	0.0065099 0.00650991 -0.707077 0.707077
+	}
+	Frame 31 {
+		Orientation	0.00902488 0.00902489 -0.707049 0.707049
+	}
+	Frame 32 {
+		Orientation	0.00997881 0.00997881 -0.707036 0.707036
+	}
+	Frame 33 {
+		Orientation	0.00972731 0.00972731 -0.70704 0.70704
+	}
+	Frame 34 {
+		Orientation	0.00902742 0.00902742 -0.707049 0.707049
+	}
+	Frame 35 {
+		Orientation	0.00796106 0.00796106 -0.707062 0.707062
+	}
+	Frame 36 {
+		Orientation	0.00661017 0.00661017 -0.707076 0.707076
+	}
+	Frame 37 {
+		Orientation	0.00505667 0.00505667 -0.707089 0.707089
+	}
+	Frame 38 {
+		Orientation	0.00338251 0.00338251 -0.707099 0.707099
+	}
+	Frame 39 {
+		Orientation	0.00166963 0.00166963 -0.707105 0.707105
+	}
+	Frame 40 {
+		Visibility 1
+		Position	0.984252	-0.0393701	7.99213
+		Orientation	0 0 -0.707107 0.707107
+	}
+-= Animation: stop, Node body =-
+	Frame 40 {
+		Visibility 1
+		Position	0.984252	-0.0393701	7.99213
+		Orientation	0 0 -0.707107 0.707107
+	}
+	Frame 41 {
+		Orientation	-0.00177172 -0.00177172 -0.707105 0.707105
+	}
+	Frame 42 {
+		Orientation	-0.0038037 -0.0038037 -0.707097 0.707097
+	}
+	Frame 43 {
+		Orientation	-0.00603324 -0.00603324 -0.707081 0.707081
+	}
+	Frame 44 {
+		Orientation	-0.00839764 -0.00839764 -0.707057 0.707057
+	}
+	Frame 45 {
+		Orientation	-0.0108342 -0.0108342 -0.707024 0.707024
+	}
+	Frame 46 {
+		Orientation	-0.0132802 -0.0132802 -0.706982 0.706982
+	}
+	Frame 47 {
+		Orientation	-0.015673 -0.015673 -0.706933 0.706933
+	}
+	Frame 48 {
+		Orientation	-0.0179498 -0.0179498 -0.706879 0.706879
+	}
+	Frame 49 {
+		Orientation	-0.0200482 -0.0200482 -0.706823 0.706822
+	}
+	Frame 50 {
+		Orientation	-0.0219053 -0.0219053 -0.706767 0.706767
+	}
+	Frame 51 {
+		Orientation	-0.0234587 -0.0234587 -0.706718 0.706717
+	}
+	Frame 52 {
+		Orientation	-0.0246457 -0.0246457 -0.706677 0.706677
+	}
+	Frame 53 {
+		Orientation	-0.0254038 -0.0254038 -0.70665 0.70665
+	}
+	Frame 54 {
+		Orientation	-0.0256705 -0.0256705 -0.706641 0.706641
+	}
+	Frame 55 {
+		Orientation	-0.0245042 -0.0245042 -0.706682 0.706682
+	}
+	Frame 56 {
+		Orientation	-0.0213784 -0.0213784 -0.706784 0.706783
+	}
+	Frame 57 {
+		Orientation	-0.0168523 -0.0168523 -0.706906 0.706906
+	}
+	Frame 58 {
+		Orientation	-0.0114854 -0.0114854 -0.707014 0.707013
+	}
+	Frame 59 {
+		Orientation	-0.00583777 -0.00583777 -0.707083 0.707083
+	}
+	Frame 60 {
+		Orientation	-0.000469832 -0.000469832 -0.707107 0.707107
+	}
+	Frame 61 {
+		Orientation	0.00405793 0.00405793 -0.707095 0.707095
+	}
+	Frame 62 {
+		Orientation	0.00718528 0.00718528 -0.70707 0.70707
+	}
+	Frame 63 {
+		Orientation	0.00835216 0.00835217 -0.707057 0.707057
+	}
+	Frame 64 {
+		Orientation	0.00766619 0.0076662 -0.707065 0.707065
+	}
+	Frame 65 {
+		Orientation	0.0058577 0.0058577 -0.707083 0.707082
+	}
+	Frame 66 {
+		Orientation	0.00330079 0.0033008 -0.707099 0.707099
+	}
+	Frame 67 {
+		Orientation	0.000369657 0.000369658 -0.707107 0.707107
+	}
+	Frame 68 {
+		Orientation	-0.00256149 -0.00256149 -0.707102 0.707102
+	}
+	Frame 69 {
+		Orientation	-0.00511841 -0.00511841 -0.707088 0.707088
+	}
+	Frame 70 {
+		Orientation	-0.00692692 -0.00692692 -0.707073 0.707073
+	}
+	Frame 71 {
+		Orientation	-0.0076129 -0.0076129 -0.707066 0.707066
+	}
+	Frame 72 {
+		Orientation	-0.00735183 -0.00735183 -0.707069 0.707069
+	}
+	Frame 73 {
+		Orientation	-0.00665218 -0.00665218 -0.707075 0.707075
+	}
+	Frame 74 {
+		Orientation	-0.00563923 -0.00563923 -0.707084 0.707084
+	}
+	Frame 75 {
+		Orientation	-0.0044383 -0.0044383 -0.707093 0.707093
+	}
+	Frame 76 {
+		Orientation	-0.0031747 -0.0031747 -0.7071 0.7071
+	}
+	Frame 77 {
+		Orientation	-0.00197375 -0.00197375 -0.707104 0.707104
+	}
+	Frame 78 {
+		Orientation	-0.000960768 -0.000960768 -0.707106 0.707106
+	}
+	Frame 79 {
+		Orientation	-0.000261078 -0.000261078 -0.707107 0.707107
+	}
+	Frame 80 {
+		Visibility 1
+		Position	0.984252	-0.0393701	7.99213
+		Orientation	0 0 -0.707107 0.707107
+	}
+-= Animation: fire, Node gun =-
+	Frame 110 {
+		Visibility 1
+		Position	0.374016	-18.4925	-0.0467783
+		Orientation	0 -0.707107 0 0.707107
+	}
+	Frame 111 {
+		Position	0.374016	-17.6616	-0.0467785
+	}
+	Frame 112 {
+		Position	0.374016	-15.5843	-0.0467791
+	}
+	Frame 113 {
+		Position	0.374016	-12.8838	-0.0467799
+	}
+	Frame 114 {
+		Position	0.37402	-10.1833	-0.0467806
+	}
+	Frame 115 {
+		Position	0.374016	-8.10604	-0.0467812
+	}
+	Frame 116 {
+		Position	0.374016	-7.27512	-0.0467814
+	}
+	Frame 117 {
+		Position	0.37402	-7.33192	-0.0467814
+	}
+	Frame 118 {
+		Position	0.374016	-7.49583	-0.0467814
+	}
+	Frame 119 {
+		Position	0.37402	-7.75712	-0.0467813
+	}
+	Frame 120 {
+		Position	0.374016	-8.10604	-0.0467812
+	}
+	Frame 121 {
+		Position	0.374012	-8.53285	-0.0467811
+	}
+	Frame 122 {
+		Position	0.37402	-9.02784	-0.0467809
+	}
+	Frame 123 {
+		Position	0.374016	-9.58124	-0.0467808
+	}
+	Frame 124 {
+		Position	0.37402	-10.1833	-0.0467806
+	}
+	Frame 125 {
+		Position	0.374016	-10.8244	-0.0467804
+	}
+	Frame 126 {
+		Position	0.374016	-11.4946	-0.0467802
+	}
+	Frame 127 {
+		Position	0.374016	-12.1843	-0.04678
+	}
+	Frame 128 {
+		Position	0.374016	-12.8838	-0.0467799
+	}
+	Frame 129 {
+		Position	0.374016	-13.5833	-0.0467797
+	}
+	Frame 130 {
+		Position	0.374016	-14.273	-0.0467795
+	}
+	Frame 131 {
+		Position	0.374016	-14.9432	-0.0467793
+	}
+	Frame 132 {
+		Position	0.374016	-15.5843	-0.0467791
+	}
+	Frame 133 {
+		Position	0.374016	-16.1864	-0.0467789
+	}
+	Frame 134 {
+		Position	0.374016	-16.7398	-0.0467788
+	}
+	Frame 135 {
+		Position	0.374016	-17.2348	-0.0467786
+	}
+	Frame 136 {
+		Position	0.374016	-17.6616	-0.0467785
+	}
+	Frame 137 {
+		Position	0.374016	-18.0105	-0.0467784
+	}
+	Frame 138 {
+		Position	0.374016	-18.2718	-0.0467783
+	}
+	Frame 139 {
+		Position	0.374016	-18.4357	-0.0467783
+	}
+	Frame 140 {
+		Visibility 1
+		Position	0.374016	-18.4925	-0.0467783
+		Orientation	0 -0.707107 0 0.707107
+	}
+-= Animation: open, Node cover1 =-
+	Frame 80 {
+		Visibility 1
+		Position	-7.61832	32.6138	15.9337
+		Orientation	0 0 0 1
+	}
+	Frame 81 {
+		Orientation	0 0 -0.00279255 0.999996
+	}
+	Frame 82 {
+		Orientation	0 0 -0.0109161 0.99994
+	}
+	Frame 83 {
+		Orientation	0 0 -0.0239882 0.999712
+	}
+	Frame 84 {
+		Orientation	0 0 -0.0416224 0.999133
+	}
+	Frame 85 {
+		Orientation	0 0 -0.0634245 0.997987
+	}
+	Frame 86 {
+		Orientation	0 0 -0.0889899 0.996032
+	}
+	Frame 87 {
+		Orientation	0 0 -0.117901 0.993025
+	}
+	Frame 88 {
+		Orientation	0 0 -0.149725 0.988728
+	}
+	Frame 89 {
+		Orientation	0 0 -0.184015 0.982923
+	}
+	Frame 90 {
+		Orientation	0 0 -0.220312 0.975429
+	}
+	Frame 91 {
+		Orientation	0 0 -0.258147 0.966106
+	}
+	Frame 92 {
+		Orientation	0 0 -0.297044 0.954864
+	}
+	Frame 93 {
+		Orientation	0 0 -0.33653 0.941673
+	}
+	Frame 94 {
+		Orientation	0 0 -0.376139 0.926563
+	}
+	Frame 95 {
+		Orientation	0 0 -0.415418 0.90963
+	}
+	Frame 96 {
+		Orientation	0 0 -0.453937 0.891033
+	}
+	Frame 97 {
+		Orientation	0 0 -0.491295 0.870993
+	}
+	Frame 98 {
+		Orientation	0 0 -0.527122 0.84979
+	}
+	Frame 99 {
+		Orientation	0 0 -0.56109 0.827755
+	}
+	Frame 100 {
+		Orientation	0 0 -0.592912 0.805267
+	}
+	Frame 101 {
+		Orientation	0 0 -0.622345 0.782743
+	}
+	Frame 102 {
+		Orientation	0 0 -0.649187 0.760629
+	}
+	Frame 103 {
+		Orientation	0 0 -0.673275 0.739392
+	}
+	Frame 104 {
+		Orientation	0 0 -0.69448 0.719512
+	}
+	Frame 105 {
+		Orientation	0 0 -0.712699 0.70147
+	}
+	Frame 106 {
+		Orientation	0 0 -0.727843 0.685744
+	}
+	Frame 107 {
+		Orientation	0 0 -0.739828 0.672796
+	}
+	Frame 108 {
+		Orientation	0 0 -0.748561 0.663066
+	}
+	Frame 109 {
+		Orientation	0 0 -0.753923 0.656963
+	}
+	Frame 110 {
+		Visibility 1
+		Position	-7.61832	32.6138	15.9337
+		Orientation	0 0 -0.755754 0.654855
+	}
+-= Animation: open2, Node cover2 =-
+	Frame 140 {
+		Visibility 1
+		Position	-6.55345	5.75385	26.8769
+		Orientation	0 0 0 1
+	}
+	Frame 141 {
+		Position	-6.55345	5.75385	26.8793
+		Orientation	0 0 0.0400155 0.999199
+	}
+	Frame 142 {
+		Position	-6.55345	5.75385	26.8859
+		Orientation	0 0 0.152066 0.98837
+	}
+	Frame 143 {
+		Position	-6.55345	5.75385	26.8962
+		Orientation	0 0 0.320944 0.947098
+	}
+	Frame 144 {
+		Position	-6.55345	5.75385	26.9095
+		Orientation	0 0 0.523589 0.851971
+	}
+	Frame 145 {
+		Position	-6.55345	5.75385	26.925
+		Orientation	0 0 0.727374 0.686242
+	}
+	Frame 146 {
+		Position	-6.55345	5.75385	26.9422
+		Orientation	0 0 0.893841 0.448383
+	}
+	Frame 147 {
+		Position	-6.55345	5.75385	26.9604
+		Orientation	0 0 0.987725 0.156205
+	}
+	Frame 148 {
+		Position	-6.55345	5.75385	26.979
+		Orientation	0 0 0.987725 -0.156205
+	}
+	Frame 149 {
+		Position	-6.55345	5.75385	26.9972
+		Orientation	0 0 0.893841 -0.448383
+	}
+	Frame 150 {
+		Position	-6.55345	5.75385	27.0144
+		Orientation	0 0 -0.727374 0.686242
+	}
+	Frame 151 {
+		Position	-6.55345	5.75385	27.0299
+		Orientation	0 0 -0.523589 0.851971
+	}
+	Frame 152 {
+		Position	-6.55345	5.75385	27.0432
+		Orientation	0 0 -0.320943 0.947098
+	}
+	Frame 153 {
+		Position	-6.55345	5.75385	27.0534
+		Orientation	0 0 -0.152066 0.98837
+	}
+	Frame 154 {
+		Position	-6.55345	5.75385	27.0601
+		Orientation	0 0 -0.0400156 0.999199
+	}
+	Frame 155 {
+		Position	-6.55345	5.75385	27.0625
+		Orientation	0 0 0 1
+	}
+	Frame 156 {
+		Position	-6.46485	5.82444	27.0625
+	}
+	Frame 157 {
+		Position	-6.21553	6.0231	27.0625
+	}
+	Frame 158 {
+		Position	-5.83023	6.33011	27.0625
+	}
+	Frame 159 {
+		Position	-5.33366	6.72577	27.0625
+	}
+	Frame 160 {
+		Position	-4.75056	7.19039	27.0625
+	}
+	Frame 161 {
+		Position	-4.10564	7.70426	27.0625
+	}
+	Frame 162 {
+		Position	-3.42363	8.24768	27.0625
+	}
+	Frame 163 {
+		Position	-2.72926	8.80095	27.0625
+	}
+	Frame 164 {
+		Position	-2.04725	9.34437	27.0625
+	}
+	Frame 165 {
+		Position	-1.40233	9.85824	27.0625
+	}
+	Frame 166 {
+		Position	-0.819223	10.3229	27.0625
+	}
+	Frame 167 {
+		Position	-0.322654	10.7185	27.0625
+	}
+	Frame 168 {
+		Position	0.062649	11.0255	27.0625
+	}
+	Frame 169 {
+		Position	0.311963	11.2242	27.0625
+	}
+	Frame 170 {
+		Visibility 1
+		Position	0.400562	11.2948	27.0625
+		Orientation	0 0 0 1
+	}

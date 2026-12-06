@@ -1,0 +1,13 @@
+{from "pattern mgun"
+	{filling "ammo mgun" 25}
+	{entity "madsen"}
+	{fireSound	"mgun/madsen_burst/"}
+	{rechargeTime 2.5}
+
+	("burst_long")
+	("speed" s(740))
+	{Spreading 1
+		{SpreadPower	1}
+		{BurstAccuracy 100 97.5 95 92.5 90 85 80 75 70}
+	}
+}

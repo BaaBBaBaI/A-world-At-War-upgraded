@@ -1,0 +1,6 @@
+{material bump
+	{diffuse "$/model/wot/kv_track"}
+	{bump "$/model/wot/kv_track_nm"}
+	{color "255 255 255 127"}
+	{blend test}
+}
