@@ -45,7 +45,7 @@
 		("veterancy_1")
 	}
 	{inventory
-		{item "zk383" filled}
+		{item "zk-383" filled}
 		{item "ammo pistol" 700}
 		{item "bandage" 3}
 		{in_hands 0}

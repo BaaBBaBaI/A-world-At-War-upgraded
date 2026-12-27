@@ -18,7 +18,7 @@
 ;---Button 2---
 
 {"mg08_stan"            ("vs" c(300) t(all cannon)	            s(bul) n(2) g(c1) sc(5.00) b(v2) cw(2) cp(5)) {level 1} {cost 90} {fore 1.0}}
-{"flak38_wheeled_bul"   ("vs" c(300) t(all cannon)	            s(bul) n(2) g(c2) sc(5.00) b(v2) cw(2) cp(7.5)) {level 1} {cost 180} {fore 0.5}}
+{"flak38_wheeled_bul"   ("vs" c(300) t(all cannon)	            s(bul) n(2) g(c2) sc(5.00) b(v2) cw(2) cp(5)) {level 1} {cost 180} {fore 0.5}}
 
 {"sgrw34_bul"           ("vs" c(0) t(all cannon mediumcan) 	    s(bul) n(2) g(c3) sc(17.50) b(v2) cw(2) cp(5)) {level 1} {cost 280} {fore 1.0}}
 
@@ -71,21 +71,21 @@
 
 ;---Button Hero---
 
-{"hero1_bul"            ("i2"   c(60)  t(all hero) s(bul) n1(home_guard:5) n2(home_guard4:3) g(h1) b(hero)) {level 1} {cost 1.0} {fore -0.5}}
+{"hero1_bul"            ("i2"   c(120) t(all hero) s(bul) n1(home_guard:5) n2(home_guard4:3) g(h1) b(hero)) {level 1} {cost 1.0} {fore -0.5}}
 {"hero14_bul"           ("2v"   c(120) c1(horse_scout) c2(horse_trooper) t(all hero) s(bul) n1(scout:1) n2(scout2:1) g(h1) b(hero)) {level 1} {cost 1.0} {fore -0.5}}
-{"hero2_bul"            ("v1"   c(70)  c1(ketten)           t(all hero) s(bul) n1(scout:1) n2(scout2:1) g(h2) b(hero)) {level 1} {cost 2.0} {fore -0.5}}
-{"hero3_bul"            ("i3"   c(120) t(all hero) s(bul) n1(elite4:3) n2(elite5:4) n3(elite6:1) g(h2) b(hero)) {level 1} {cost 2.0} {fore -0.5}}
-{"hero4_bul"            ("v1"   c(120) c1(yag10_29k)        t(all hero) s(bul) n1(tankman:3) n2(tankman2:1) g(h2) b(hero)) {level 1} {cost 2.0} {fore -0.5}}
+{"hero2_bul"            ("v1"   c(240) c1(ketten)           t(all hero) s(bul) n1(scout:1) n2(scout2:1) g(h2) b(hero)) {level 1} {cost 2.0} {fore -0.5}}
+{"hero3_bul"            ("i3"   c(240) t(all hero) s(bul) n1(elite4:3) n2(elite5:4) n3(elite6:1) g(h2) b(hero)) {level 1} {cost 2.0} {fore -0.5}}
+{"hero4_bul"            ("v1"   c(240) c1(yag10_29k)        t(all hero) s(bul) n1(tankman:3) n2(tankman2:1) g(h2) b(hero)) {level 1} {cost 2.0} {fore -0.5}}
 
-{"hero5_bul"            ("v4"   c(160) c1(np_sdkfz251_bul)  t(all hero) s(bul) n1(elite:4) n2(elite2:2) n3(elite3:2) n4(elite_at:2) g(h3) b(hero)) {level 1} {cost 3.0} {fore -0.5}}
-{"hero6_bul"            ("v1"   c(180) c1(maresal)          t(all hero) s(bul) n1(tankman:1) n2(tankman2:1) g(h3) b(hero)) {level 1} {cost 3.0} {fore -0.5}}
-{"hero7_bul"            ("i2"   c(180) t(all hero) s(bul) n1(home_guard:4) n2(home_guard3:2) g(h3) b(hero)) {level 1} {cost 3.0} {fore -0.5}}
+{"hero5_bul"            ("v4"   c(360) c1(np_sdkfz251_bul)  t(all hero) s(bul) n1(elite:4) n2(elite2:2) n3(elite3:2) n4(elite_at:2) g(h3) b(hero)) {level 1} {cost 3.0} {fore -0.5}}
+{"hero6_bul"            ("v1"   c(360) c1(maresal)          t(all hero) s(bul) n1(tankman:1) n2(tankman2:1) g(h3) b(hero)) {level 1} {cost 3.0} {fore -0.5}}
+{"hero7_bul"            ("i2"   c(360) t(all hero) s(bul) n1(home_guard:4) n2(home_guard3:2) g(h3) b(hero)) {level 1} {cost 3.0} {fore -0.5}}
 
-{"hero8_bul"            ("v2"   c(240) c1(pak40)            t(all hero) s(bul) n1(vehicle_supporter:2) g(h4) b(hero)) {level 1} {cost 4.0} {fore -0.5}}
-{"hero9_bul"            ("v1"   c(300) c1(m9053_bul)        t(all hero) s(bul) n1(tankman:3) n2(tankman2:1) g(h4) b(hero)) {level 1} {cost 4.0} {fore -0.5}}
+{"hero8_bul"            ("v2"   c(480) c1(pak40)            t(all hero) s(bul) n1(vehicle_supporter:2) g(h4) b(hero)) {level 1} {cost 4.0} {fore -0.5}}
+{"hero9_bul"            ("v1"   c(480) c1(m9053_bul)        t(all hero) s(bul) n1(tankman:3) n2(tankman2:1) g(h5) b(hero)) {level 1} {cost 4.0} {fore -0.5}}
 {"hero10_bul"           ("v1"   c(480) c1(wespe)            t(all hero) s(bul) n1(tankman:3) n2(tankman2:1) g(h4) b(hero)) {level 1} {cost 4.0} {fore -0.5}}
 
-{"hero11_bul"           ("i2"   c(240) t(all hero) s(bul) n1(radioman:1) n2(smg:2) g(h5) b(hero)) {level 1} {cost 5.0} {fore -0.5}}
+{"hero11_bul"           ("i2"   c(480) t(all hero) s(bul) n1(radioman:1) n2(smg:2) g(h4) b(hero)) {level 1} {cost 5.0} {fore -0.5}}
 
-{"hero12_bul"           ("v1"   c(360) c1(kv-2_ger)         t(all hero) s(bul) n1(tankman:3) n2(tankman2:1) g(h6) b(hero)) {level 1} {cost 6.0} {fore -0.5}}
-{"hero13_bul"           ("2art" c(330) c1(np_sig33_bul) c2(np_sig33_bul) t(all hero) s(bul) n1(vehicle_supporter:2) n2(vehicle_supporter:2) n3(oficer:1) g(h6) b(hero)) {level 1} {cost 6.0} {fore -0.5}}
+{"hero12_bul"           ("v1"   c(720) c1(kv-2_ger)         t(all hero) s(bul) n1(tankman:3) n2(tankman2:1) g(h6) b(hero)) {level 1} {cost 6.0} {fore -0.5}}
+{"hero13_bul"           ("2art" c(660) c1(np_sig33_bul) c2(np_sig33_bul) t(all hero) s(bul) n1(vehicle_supporter:2) n2(vehicle_supporter:2) n3(oficer:1) g(h7) b(hero)) {level 1} {cost 6.0} {fore -0.5}}

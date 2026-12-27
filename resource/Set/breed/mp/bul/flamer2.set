@@ -8,7 +8,7 @@
 		{head "helmet2_ger2"}
 	}
 	{perks
-		{"health" "150%"
+		{"health" "250%"
 		}
 		{"health_regeneration" "100%"
 		}
