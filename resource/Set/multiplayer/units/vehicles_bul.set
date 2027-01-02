@@ -72,14 +72,14 @@
 ;---Button Hero---
 
 {"hero1_bul"            ("i2"   c(120) t(all hero) s(bul) n1(home_guard:5) n2(home_guard4:3) g(h1) b(hero)) {level 1} {cost 1.0} {fore -0.5}}
-{"hero14_bul"           ("2v"   c(120) c1(horse_scout) c2(horse_trooper) t(all hero) s(bul) n1(scout:1) n2(scout2:1) g(h1) b(hero)) {level 1} {cost 1.0} {fore -0.5}}
+{"hero14_bul"           ("2v"   c(120) c1(horse_scout) c2(horse_trooper) t(all hero) s(bul) n1(reco_sniper:1) n2(reco:1) g(h1) b(hero)) {level 1} {cost 1.0} {fore -0.5}}
 {"hero2_bul"            ("v1"   c(240) c1(ketten)           t(all hero) s(bul) n1(scout:1) n2(scout2:1) g(h2) b(hero)) {level 1} {cost 2.0} {fore -0.5}}
 {"hero3_bul"            ("i3"   c(240) t(all hero) s(bul) n1(elite4:3) n2(elite5:4) n3(elite6:1) g(h2) b(hero)) {level 1} {cost 2.0} {fore -0.5}}
 {"hero4_bul"            ("v1"   c(240) c1(yag10_29k)        t(all hero) s(bul) n1(tankman:3) n2(tankman2:1) g(h2) b(hero)) {level 1} {cost 2.0} {fore -0.5}}
 
 {"hero5_bul"            ("v4"   c(360) c1(np_sdkfz251_bul)  t(all hero) s(bul) n1(elite:4) n2(elite2:2) n3(elite3:2) n4(elite_at:2) g(h3) b(hero)) {level 1} {cost 3.0} {fore -0.5}}
 {"hero6_bul"            ("v1"   c(360) c1(maresal)          t(all hero) s(bul) n1(tankman:1) n2(tankman2:1) g(h3) b(hero)) {level 1} {cost 3.0} {fore -0.5}}
-{"hero7_bul"            ("i2"   c(360) t(all hero) s(bul) n1(home_guard:4) n2(home_guard3:2) g(h3) b(hero)) {level 1} {cost 3.0} {fore -0.5}}
+{"hero7_bul"            ("i2"   c(360) t(all hero) s(bul) n1(home_guard5:4) n2(home_guard3:2) g(h3) b(hero)) {level 1} {cost 3.0} {fore -0.5}}
 
 {"hero8_bul"            ("v2"   c(480) c1(pak40)            t(all hero) s(bul) n1(vehicle_supporter:2) g(h4) b(hero)) {level 1} {cost 4.0} {fore -0.5}}
 {"hero9_bul"            ("v1"   c(480) c1(m9053_bul)        t(all hero) s(bul) n1(tankman:3) n2(tankman2:1) g(h5) b(hero)) {level 1} {cost 4.0} {fore -0.5}}

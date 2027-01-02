@@ -858,11 +858,13 @@
 				{"home_guard2" "<c(c3baae)>partisan"}
 				{"home_guard3" "<c(c3baae)>partisan tank hunter"}
 				{"home_guard4" "<c(c3baae)>partisan hunter"}
+				{"home_guard5" "<c(c3baae)>partisan tank hunter"}
 				{"flagbearer" "<c(c3baae)>flagbearer"}
 				{"medic" "<c(c3baae)>medic"}
 				{"mgun" "<c(c3baae)>machine gunner"}
 				{"oficer" "<c(c3baae)>officer"}
 				{"radioman" "<c(c3baae)>radio operator"}
+				{"reco_sniper" "<c(c3baae)>recon sniper"}
 				{"rifle" "<c(c3baae)>rifleman"}
 				{"rifle2" "<c(c3baae)>assault rifleman"}
 				{"rifle3" "<c(c3baae)>rifleman"}

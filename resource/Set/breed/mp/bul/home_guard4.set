@@ -8,7 +8,7 @@
 		{head "winterhat_pla"}
 	}
 	{perks
-		{"health" "100%"
+		{"health" "250%"
 		}
 		{"health_regeneration" "100%"
 		}
@@ -48,6 +48,9 @@
 		{item "zk-383" filled}
 		{item "ammo pistol" 700}
 		{item "bandage" 3}
+		{item "grenade m24" 2}
+		{item "grenade m24x5" 2}
+		{item "dynamite" 1}
 		{in_hands 0}
 	}
 }

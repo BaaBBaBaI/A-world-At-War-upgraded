@@ -1190,6 +1190,7 @@
 {"mp/bul/reco" ("recon" side(bul))}
 {"mp/bul/reco2" ("recon" side(bul))}
 {"mp/bul/reco3" ("recon" side(bul))}
+{"mp/bul/reco_sniper" ("recon" side(bul))}
 {"mp/bul/tankman" ("tankman" side(bul))}
 {"mp/bul/tankman2" ("tankman2" side(bul))}
 {"mp/bul/vehicle_supporter" ("vehicle_supporter" side(bul))}
@@ -1197,6 +1198,7 @@
 {"mp/bul/home_guard2" ("home_guard" side(bul))}
 {"mp/bul/home_guard3" ("home_guard" side(bul))}
 {"mp/bul/home_guard4" ("home_guard" side(bul))}
+{"mp/bul/home_guard5" ("home_guard" side(bul))}
 {"mp/bul/rifle" ("rifle_reg" side(bul))}
 {"mp/bul/rifle2" ("rifle" side(bul))}
 {"mp/bul/rifle3" ("rifle" side(bul))}

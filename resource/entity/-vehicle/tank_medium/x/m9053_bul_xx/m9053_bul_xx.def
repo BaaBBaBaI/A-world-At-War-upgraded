@@ -1,7 +1,6 @@
 {game_entity
 	{obstacleId "tank"}
 	{Extension "m9053_xx.mdl"}
-	{Texmod "bul"}	
 	{volume "body1"
 		{tags "body"}
 		{component "body"}
